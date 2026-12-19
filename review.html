@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TFT Meta · data report</title>
+<link rel="stylesheet" href="style.css?v=250ba6d274">
+</head>
+<body>
+<main class="wrap">
+  <div class="infobox">
+    <span class="pill">Patch 19.2</span>
+    <span class="pill" id="updated" data-iso="2026-12-19T13:41:58+00:00" title="2026-12-19 13:41 UTC">Updated 2026-12-19 13:41 UTC</span>
+    
+    
+  </div>
+  <h1 class="ptitle">
+    <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,4 92,28 92,72 50,96 8,72 8,28" fill="var(--primary)"/><polygon points="50,26 72,38 72,62 50,74 28,62 28,38" fill="var(--bg)"/></svg>
+    <span>Data</span>
+    <svg class="arrow" viewBox="0 0 10 14" aria-hidden="true"><path d="M1.5 1.5 L8.5 7 L1.5 12.5 Z" fill="var(--primary)" stroke="var(--primary)" stroke-width="2" stroke-linejoin="round"/></svg>
+    <span class="hl">Report</span>
+  </h1>
+  <div class="toolbar">
+    <div class="tools"></div>
+  </div>
+
+<div class="report">
+<p><a href="index.html">‹ Back to the tier list</a></p>
+<h2>How each comp is compiled</h2>
+<ul class="how">
+  <li><b>Tier.</b> Each site's letter becomes a percentile within that site's own list, weighted by the site (table below).
+  The comp's expected finish in Diamond+ games becomes a percentile too and counts as one more vote of weight 2.0.
+  Everything is pulled to the middle by 2.0 units of weight, so a comp seen once cannot top the list.
+  S ≥ 78, A ≥ 62, B ≥ 42, C ≥ 0.</li>
+  <li><b>Board.</b> Every site and the games vote for champions; the winner is the real board (a site's, or one played
+  in games) with the most votes, never a mix nobody plays. 3 stars: same vote.</li>
+  <li><b>Positions.</b> The cells players use most in games of every rank (MetaTFT); the sites' boards settle close calls.</li>
+  <li><b>Written advice.</b> 24 comps have their advice (summary, stage 2, what matters, mistake to
+  avoid) written by hand with Claude on 2026-12-19, after reading their figures. It is shown for this patch only. The other comps show what the code finds.</li>
+  <li><b>Sample.</b> Builds and comps: the whole patch, hotfixes included. Comp averages are Diamond+; builds add the games of every
+  rank on every server (about 25 times more), which count less than as many Diamond+ games.</li>
+  <li><b>Too rare.</b> A build under 200 games, or under 2% of the champion's builds in the comp, is never recommended. It still
+  shows when you filter by item, with its number of games in orange.</li>
+  <li><b>Team items.</b> Anti-heal, armor cut and magic resist cut do not stack. The holder shown is the champion that does best with
+  the item against his own other items. Who holds what is the players' choice, so read it as a direction, not an exact gain.</li>
+  <li><b>Items.</b> Expected finish of the build in this comp (all ranks) and for the champion (Diamond+), minus
+  0.15 place when every site gives these items (only for comps without games of their own), plus 0.15 place each time the play
+  rate halves. ± is the 90 % margin.</li>
+  <li><b>Augments.</b> Most recommended by the guides first. No result figures for augments (Riot policy). The types
+  (Econ, Items...) come from TFT Academy, the only site that gives them.</li>
+  <li><b>Game plan.</b> Statistics only. Levels, rolls and the cost of being contested are averages of MetaTFT's games (all
+  ranks); the shape of the finishes is Diamond+. "Usual pace": too few games of this exact comp, so the median of its style.</li>
+  <li><b>Flame, win streak out of 10.</b> How often the comp's players win their level 4 and 5 rounds: 5 is an average comp, 10
+  is two spreads above. Reaching levels 5 and 6 fast or late moves it by one point at most. It says how the comp is played, not
+  how many places a streak brings.</li>
+  <li><b>Fist, easy to force out of 10.</b> Four needs, each from the comp's games: its own champions from the start, places
+  lost to other players of the comp, precise items, number of champions of cost 5 or more. The score is half the largest need,
+  half their mean. Our own scale, with no outside figure to check it: read it to one or two points. Grey fist: the comp needs
+  an augment or an emblem. Faded badge: no games of its own, so the middle score of its style.</li>
+  <li><b>What matters.</b> Up to three conditions, ranked by the places lost without them. Champions are compared at the same
+  level and the same board price, because a player who finds an expensive champion was rich already.</li>
+  <li><b>Key items.</b> Places lost by full builds without the item, plus how many players buy it.</li>
+  <li><b>Stage 2.</b> Only what is doable: champions of cost 1 and 2, two items at most. A 3-cost is shown apart, "if you find one".
+  Stars (★★) go to 1-costs only: with about ten natural shops by 3-1 and the shop odds of earlier sets, one given 1-cost reaches 2 stars
+  in about 43% of games, a 2-cost in 2%, a 3-cost in 0.2%. No site measures 2-star champions early, so which one is a deduction:
+  the one that holds the items, then the ones whose boards win the most early rounds.</li>
+  <li><b>Variations.</b> Boards seen in the games of the comp. Better or weaker is only said when the raw average and the
+  average at equal board price agree. A champion with the best results in four comps or more is a "lucky find", not advice for one comp.</li>
+  <li><b>Early board.</b> The level-5 board played in games that looks most like the guides' openers.</li>
+  <li><b>Short page.</b> With "Show all" off: S, A and situational comps, plus the 6 best B (average finish in Diamond+, plus
+  0.15 place each time the play rate halves). Comps listed by one site only never make it. A search looks in every comp.</li>
+</ul>
+
+<h2>Sources this run</h2>
+<table>
+  <tr><th>Site</th><th>Status</th><th>Comps</th><th>Patch</th><th>Updated</th><th>Weight</th><th>Notes</th></tr>
+  
+  <tr class="ok">
+    <td><a href="https://lacasitadeltft.com/tierlist/comps" target="_blank" rel="noopener">La Casita del TFT</a></td>
+    <td>ok</td>
+    <td>66</td><td>19.2b</td><td>2026-12-19 12:12</td>
+    <td>×1.0</td>
+    <td><pre></pre></td>
+  </tr>
+  
+  <tr class="ok">
+    <td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">MetaTFT Pro Comps</a></td>
+    <td>ok</td>
+    <td>30</td><td></td><td>2026-12-19 11:26</td>
+    <td>×1.0</td>
+    <td><pre>dangling entry 6cb04ffe-6967-46fc-b766-bfb1e8ad36df (tier=None) skipped</pre></td>
+  </tr>
+  
+  <tr class="ok">
+    <td><a href="https://tftacademy.com/tierlist/comps" target="_blank" rel="noopener">TFT Academy</a></td>
+    <td>ok</td>
+    <td>48</td><td></td><td>2026-12-19 07:24</td>
+    <td>×1.5</td>
+    <td><pre></pre></td>
+  </tr>
+  
+  <tr class="ok">
+    <td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">tftactics.gg</a></td>
+    <td>ok</td>
+    <td>40</td><td>19.2</td><td></td>
+    <td>×0.5</td>
+    <td><pre></pre></td>
+  </tr>
+  
+  <tr class="ok">
+    <td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">TFT Coaching</a></td>
+    <td>ok</td>
+    <td>24</td><td>19.1</td><td>2026-12-16 09:43</td>
+    <td>×0.5 (halved: older patch)</td>
+    <td><pre></pre></td>
+  </tr>
+  
+  <tr class="ok">
+    <td><a href="https://tftflow.com/" target="_blank" rel="noopener">TFT Flow</a></td>
+    <td>ok</td>
+    <td>36</td><td>19.2</td><td></td>
+    <td>×0.75</td>
+    <td><pre></pre></td>
+  </tr>
+  
+  <tr class="off">
+    <td><a href="https://bunnymuffins.lol/meta/" target="_blank" rel="noopener">BunnyMuffins</a></td>
+    <td>skipped</td>
+    <td></td><td></td><td></td>
+    <td>×1.0</td>
+    <td><pre>not run this time</pre></td>
+  </tr>
+  
+  <tr class="off">
+    <td><a href="https://lolchess.gg/meta" target="_blank" rel="noopener">lolchess.gg</a></td>
+    <td>skipped</td>
+    <td></td><td></td><td></td>
+    <td>×0.75</td>
+    <td><pre>disabled in config.toml</pre></td>
+  </tr>
+  
+</table>
+
+<h2>Warnings</h2><ul><li>static data: trait DA_Heartsteel19 (Heartsteel) has odd breakpoints [1, 3, 5, 7, 7]</li><li>static data: trait DA_OceanSong19 (Beach Pop) has odd breakpoints [0]</li><li>static data: trait DA_Pentakill19 (Pentakill) has odd breakpoints [3, 5, 7, 7]</li><li>static data: trait DA_TrueDamage19 (True Damage) has odd breakpoints [3, 5, 5, 3, 5, 5]</li><li>static data: trait DA_MysticInstrument19 (Mystical Instrument) has odd breakpoints [0]</li><li>tftcoaching: tier list still on patch 19.1 (newest 19.2): weight x0.5</li></ul>
+
+<h2>Matches to check <small>(6)</small></h2>
+<p>A comp whose link to another canonical comp is about as strong as its link to its own (score = shared-unit
+Jaccard + 0.2 if the main carry is shared). A score of 0 on its own side means it was kept apart because the other
+group already holds a comp from the same site. Fix with <code>data/manual_matches.yaml</code>.</p>
+<table>
+  <tr><th>Comp (key)</th><th>Placed in</th><th>Own</th><th>Also close to</th><th>Score</th></tr>
+  
+  <tr><td>KAI&#39;SA &gt; Lvl 7 reroll<br><code>metatft_pro:b9f12477-6ddf-4d8f-8bb1-f4909a1499cf</code></td><td>KAI&#39;SA &gt; Lvl 7 reroll</td><td>0.0</td>
+      <td>Draven Viego Reroll<br><code>tftcoaching:zskknpo</code></td><td>0.556</td></tr>
+  
+  <tr><td>Senna Reroll<br><code>tftcoaching:tlr3uqs</code></td><td>Senna Reroll</td><td>0.0</td>
+      <td>EZ Lucian<br><code>lacasita:lucian</code></td><td>0.617</td></tr>
+  
+  <tr><td>100% Chance of Slay<br><code>lacasita:100-chance-of-slay</code></td><td>100% Chance of Slay</td><td>0.0</td>
+      <td>K/DA RE/ROLL<br><code>tftacademy:set-19-kda-reroll</code></td><td>0.9</td></tr>
+  
+  <tr><td>Klap&#39;Sante<br><code>lacasita:klapsante</code></td><td>Klap&#39;Sante</td><td>0.0</td>
+      <td>6 Bodyguard Renata<br><code>tftcoaching:ktf0j02</code></td><td>0.667</td></tr>
+  
+  <tr><td>Heartsteel Slayers<br><code>tftactics:heartsteel-slayers</code></td><td>Max Cap Slayers</td><td>0.617</td>
+      <td>Slayer Viego<br><code>tftacademy:set-19-slayer-viego</code></td><td>0.778</td></tr>
+  
+  <tr><td>Ionic Spark Renegades<br><code>tftactics:ionic-spark-renegades</code></td><td>Ionic Spark Renegades</td><td>0.0</td>
+      <td>Full Ionic Spark<br><code>lacasita:full-ionic-spark</code></td><td>0.617</td></tr>
+  
+</table>
+
+
+
+
+
+<h2>Measured strength: comps without a MetaTFT group <small>(24 of 82)</small></h2>
+<p>No MetaTFT group (Diamond+, last 10 days) shares enough units with any site's board of the comp:
+Jaccard 0.60 when the comp's carry holds items in the group,
+0.75 otherwise. Their tier, board and
+items come from the sites alone.</p>
+<ul class="cols"><li>Dig On This Jazz <small>(B · 1 site)</small></li><li>Swiftstriker Graves <small>(B · 3 sites)</small></li><li>Bitch Please <small>(B · 1 site)</small></li><li>Classic Rock Jhin <small>(B · 1 site)</small></li><li>DO IT, MALZAHAR! <small>(B · 1 site)</small></li><li>Full Tanky Malzahar <small>(B · 1 site)</small></li><li>Heartsteel Malzahar <small>(B · 1 site)</small></li><li>Beach Pop Choreographers <small>(B · 1 site)</small></li><li>EDM Swiftstrikers <small>(B · 1 site)</small></li><li>Ionic Spark Renegades <small>(B · 1 site)</small></li><li>Jazz Swiftstrikers <small>(B · 1 site)</small></li><li>R&amp;B Arcanists <small>(B · 1 site)</small></li><li>DIEGO <small>(B · 6 sites)</small></li><li>Trickshot Draven <small>(B · 2 sites)</small></li><li>Senna Reroll <small>(C · 1 site)</small></li><li>Akali 350+ Cashout <small>(C · 1 site)</small></li><li>Candy-Sweet Lux <small>(C · 1 site)</small></li><li>GNAR &gt; Juggernaut &gt; Lvl 5 reroll <small>(C · 1 site)</small></li><li>Good Collab Camille <small>(C · 1 site)</small></li><li>I LOVE U-NARA <small>(C · 1 site)</small></li><li>Together on the beach <small>(C · 1 site)</small></li><li>Varmille Reroll <small>(C · 1 site)</small></li><li>True Damage Cashout <small>(C · 1 site)</small></li><li>Dig On This Jazz <small>(A, X · 1 site)</small></li></ul>
+<h2>Measured strength: matches to check <small>(Jaccard under 0.8)</small></h2>
+<table>
+  <tr><th>Comp</th><th>Tier</th><th>MetaTFT group</th><th>Jaccard</th><th>Boards</th><th>Expected place</th><th>Same group as</th></tr>
+  
+  <tr><td>Xayah Flex</td><td>B</td><td><code>431044</code></td><td>0.64</td>
+      <td>5,294</td><td>4.61 ±0.05</td>
+      <td></td></tr>
+  
+  <tr><td>True Damage Cashout</td><td>C</td><td><code>431015</code></td><td>0.60</td>
+      <td>10,326</td><td>4.52 ±0.04</td>
+      <td>Sad Senna</td></tr>
+  
+  <tr><td>100% Chance of Slay</td><td>C</td><td><code>431061</code></td><td>0.70</td>
+      <td>1,052</td><td>5.47 ±0.11</td>
+      <td>FIRE/STARTER</td></tr>
+  
+  <tr><td>Klap&#39;Sante</td><td>C</td><td><code>431040</code></td><td>0.60</td>
+      <td>1,234</td><td>5.04 ±0.10</td>
+      <td>6 Bodyguard Renata</td></tr>
+  
+  <tr><td>Heartsteel Managers</td><td>C</td><td><code>431063</code></td><td>0.60</td>
+      <td>602</td><td>5.31 ±0.16</td>
+      <td></td></tr>
+  
+  <tr><td>Lifeguard on Duty</td><td>C</td><td><code>431054</code></td><td>0.78</td>
+      <td>202</td><td>5.67 ±0.23</td>
+      <td></td></tr>
+  
+  <tr><td>Samira IQ</td><td>C</td><td><code>431051</code></td><td>0.60</td>
+      <td>577</td><td>5.66 ±0.15</td>
+      <td></td></tr>
+  
+  <tr><td>Kaynarina</td><td>C</td><td><code>431057</code></td><td>0.62</td>
+      <td>330</td><td>5.90 ±0.17</td>
+      <td></td></tr>
+  
+  <tr><td>He&#39;s Electric Kennen</td><td>B</td><td><code>431003</code></td><td>0.78</td>
+      <td>660</td><td>4.28 ±0.14</td>
+      <td></td></tr>
+  
+  <tr><td>100% Chance of Slay</td><td>C</td><td><code>431061</code></td><td>0.70</td>
+      <td>1,052</td><td>5.47 ±0.11</td>
+      <td>FIRE/STARTER</td></tr>
+  
+  <tr><td>Dancin N Prancin Lillia</td><td>C</td><td><code>431016</code></td><td>0.78</td>
+      <td>512</td><td>4.69 ±0.17</td>
+      <td>K/DA RE/ROLL</td></tr>
+  
+  <tr><td>How to play Double Trouble V2</td><td>-</td><td><code>431008</code></td><td>0.71</td>
+      <td>7,008</td><td>4.53 ±0.04</td>
+      <td>Slayer Viego</td></tr>
+  
+</table>
+
+
+<h2>Comps listed by one site <small>(31)</small></h2>
+<ul class="cols"><li>Dig On This Jazz <small>(TFT Academy X (A))</small></li><li>Dig On This Jazz <small>(La Casita del TFT A)</small></li><li>Bitch Please <small>(La Casita del TFT B)</small></li><li>Classic Rock Jhin <small>(La Casita del TFT B)</small></li><li>DO IT, MALZAHAR! <small>(La Casita del TFT B)</small></li><li>Full Tanky Malzahar <small>(La Casita del TFT B)</small></li><li>Heartsteel Malzahar <small>(La Casita del TFT B)</small></li><li>Beach Pop Choreographers <small>(tftactics.gg A)</small></li><li>EDM Swiftstrikers <small>(tftactics.gg A)</small></li><li>Ionic Spark Renegades <small>(tftactics.gg A)</small></li><li>Jazz Swiftstrikers <small>(tftactics.gg A)</small></li><li>R&amp;B Arcanists <small>(tftactics.gg A)</small></li><li>KAI&#39;SA &gt; Lvl 7 reroll <small>(MetaTFT Pro Comps B)</small></li><li>Senna Reroll <small>(TFT Coaching C)</small></li><li>Akali 350+ Cashout <small>(La Casita del TFT C)</small></li><li>Candy-Sweet Lux <small>(La Casita del TFT C)</small></li><li>GNAR &gt; Juggernaut &gt; Lvl 5 reroll <small>(MetaTFT Pro Comps C)</small></li><li>Ashe Strikers <small>(TFT Academy C)</small></li><li>Good Collab Camille <small>(La Casita del TFT D)</small></li><li>I LOVE U-NARA <small>(La Casita del TFT D)</small></li><li>Together on the beach <small>(La Casita del TFT D)</small></li><li>Varmille Reroll <small>(La Casita del TFT D)</small></li><li>True Damage Cashout <small>(TFT Academy C)</small></li><li>Juggernaut Yummi <small>(La Casita del TFT C)</small></li><li>100% Chance of Slay <small>(La Casita del TFT B)</small></li><li>Klap&#39;Sante <small>(La Casita del TFT C)</small></li><li>Heartsteel Managers <small>(tftactics.gg A)</small></li><li>Lifeguard on Duty <small>(tftactics.gg A)</small></li><li>Samira IQ <small>(La Casita del TFT C)</small></li><li>How to play Double Trouble V1 <small>(La Casita del TFT X)</small></li><li>How to play Double Trouble V2 <small>(La Casita del TFT X)</small></li></ul>
+
+
+<h2>Items with no Riot id <small>(shown by name; they do not affect matching)</small></h2>
+<ul class="cols"><li><code>TFT_Item_PowerGauntlet</code> × 25</li></ul>
+
+<h2>All matches</h2>
+<table class="small">
+  <tr><th>Our comp</th><th>Site</th><th>Their name</th><th>Tier</th><th>Key for manual_matches.yaml</th></tr>
+  
+  <tr><td>100% Chance of Slay</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/100-chance-of-slay" target="_blank" rel="noopener">100% Chance of Slay</a></td><td>B</td><td><code>lacasita:100-chance-of-slay</code></td></tr>
+  
+  <tr><td>100% Chance of Slay</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">KAI&#39;SA &amp; EVELYNN &gt; Augment: Hundred Percent Chance Of Slay &gt; Lvl 7 reroll</a></td><td>A</td><td><code>metatft_pro:7ba37635-1fd1-487a-93fd-1e83ba4f4434</code></td></tr>
+  
+  <tr><td>100% Chance of Slay</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-kda-eve-kaisa" target="_blank" rel="noopener">100% Chance of Slay</a></td><td>X (B)</td><td><code>tftacademy:set-19-kda-eve-kaisa</code></td></tr>
+  
+  <tr><td>6 Bodyguard Renata</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/bodyguard-jax" target="_blank" rel="noopener">Renata Guards</a></td><td>C</td><td><code>lacasita:bodyguard-jax</code></td></tr>
+  
+  <tr><td>6 Bodyguard Renata</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">6 Bodyguard Renata</a></td><td>C</td><td><code>tftcoaching:ktf0j02</code></td></tr>
+  
+  <tr><td>6 Bodyguard Renata</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/renata-bodyguards" target="_blank" rel="noopener">Renata Bodyguards</a></td><td>Other</td><td><code>tftflow:renata-bodyguards</code></td></tr>
+  
+  <tr><td>Ahri Alune</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/ahri-alune" target="_blank" rel="noopener">Ahri Alune</a></td><td>A</td><td><code>lacasita:ahri-alune</code></td></tr>
+  
+  <tr><td>Ahri Alune</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-ahri-alune" target="_blank" rel="noopener">Ahri Alune</a></td><td>B</td><td><code>tftacademy:set-19-ahri-alune</code></td></tr>
+  
+  <tr><td>Ahri Alune</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Ahri Alune</a></td><td>B</td><td><code>tftcoaching:p3pyylf</code></td></tr>
+  
+  <tr><td>Ahri Alune</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/choreographer-ahri" target="_blank" rel="noopener">Choreographer Ahri</a></td><td>Default</td><td><code>tftflow:choreographer-ahri</code></td></tr>
+  
+  <tr><td>Ahri Mel</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/kda-flex-duo" target="_blank" rel="noopener">Jazz Ahri</a></td><td>B</td><td><code>lacasita:kda-flex-duo</code></td></tr>
+  
+  <tr><td>Ahri Mel</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Ahri Mel</a></td><td>B</td><td><code>tftcoaching:oqyzfjy</code></td></tr>
+  
+  <tr><td>Ahri Yuumi</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/yummi-can-carry" target="_blank" rel="noopener">Yummi can Carry!</a></td><td>A</td><td><code>lacasita:yummi-can-carry</code></td></tr>
+  
+  <tr><td>Ahri Yuumi</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">AHRI &gt; Lvl 8 push</a></td><td>A</td><td><code>metatft_pro:feb400c3-1e26-473c-b122-619758c0c4e4</code></td></tr>
+  
+  <tr><td>Ahri Yuumi</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-ahri-yuumi" target="_blank" rel="noopener">Ahri Yuumi</a></td><td>A</td><td><code>tftacademy:set-19-ahri-yuumi</code></td></tr>
+  
+  <tr><td>Ahri Yuumi</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Synthwave Choreographers</a></td><td>S</td><td><code>tftactics:synthwave-choreographers</code></td></tr>
+  
+  <tr><td>Akali 350+ Cashout</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/true-damae-special-cashout-375" target="_blank" rel="noopener">Akali 350+ Cashout</a></td><td>C</td><td><code>lacasita:true-damae-special-cashout-375</code></td></tr>
+  
+  <tr><td>Ashe Lulu</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/campfire-ashe" target="_blank" rel="noopener">Campfire Ashe</a></td><td>A</td><td><code>lacasita:campfire-ashe</code></td></tr>
+  
+  <tr><td>Ashe Lulu</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">ASHE &gt; Lvl 6 reroll</a></td><td>A</td><td><code>metatft_pro:dc4df716-251a-4948-8e1f-5e7329b5f326</code></td></tr>
+  
+  <tr><td>Ashe Lulu</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-ashe-lulu" target="_blank" rel="noopener">Ashe Lulu</a></td><td>A</td><td><code>tftacademy:set-19-ashe-lulu</code></td></tr>
+  
+  <tr><td>Ashe Lulu</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Beach Pop Swiftstrikers</a></td><td>S</td><td><code>tftactics:beach-pop-swiftstrikers</code></td></tr>
+  
+  <tr><td>Ashe Lulu</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/juggernaut-ashe-2" target="_blank" rel="noopener">Juggernaut Ashe</a></td><td>Meta</td><td><code>tftflow:juggernaut-ashe-2</code></td></tr>
+  
+  <tr><td>Ashe Strikers</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-ashe-reroll" target="_blank" rel="noopener">Ashe Strikers</a></td><td>C</td><td><code>tftacademy:set-19-ashe-reroll</code></td></tr>
+  
+  <tr><td>Axe Crescendo Olaf</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/olaf-and-more" target="_blank" rel="noopener">Olaf and More</a></td><td>X</td><td><code>lacasita:olaf-and-more</code></td></tr>
+  
+  <tr><td>Axe Crescendo Olaf</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">OLAF Hero &gt; Axe Crescendo &gt; Lvl 5 reroll</a></td><td>B</td><td><code>metatft_pro:bc74ae21-e28d-45bd-9955-1a18a366f56d</code></td></tr>
+  
+  <tr><td>Axe Crescendo Olaf</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-axe-crescendo-olaf" target="_blank" rel="noopener">Axe Crescendo Olaf</a></td><td>X (C)</td><td><code>tftacademy:set-19-axe-crescendo-olaf</code></td></tr>
+  
+  <tr><td>Axe Crescendo Olaf</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Axe Crescendo</a></td><td>A</td><td><code>tftactics:axe-crescendo</code></td></tr>
+  
+  <tr><td>Axe Crescendo Olaf</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/axe-crescendo-olaf" target="_blank" rel="noopener">Axe Crescendo Olaf</a></td><td>Other</td><td><code>tftflow:axe-crescendo-olaf</code></td></tr>
+  
+  <tr><td>BEAST Gu Feng</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/legendary-gu-feng" target="_blank" rel="noopener">Gu Feng Fast 9</a></td><td>A</td><td><code>lacasita:legendary-gu-feng</code></td></tr>
+  
+  <tr><td>BEAST Gu Feng</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-gu-feng" target="_blank" rel="noopener">BEAST Gu Feng</a></td><td>X (A)</td><td><code>tftacademy:set-19-gu-feng</code></td></tr>
+  
+  <tr><td>BEAST Gu Feng</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Gu Feng Hitmaker</a></td><td>A</td><td><code>tftactics:gu-feng-hitmaker</code></td></tr>
+  
+  <tr><td>BEAST Gu Feng</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Gu Feng</a></td><td>A</td><td><code>tftcoaching:cfmnkey</code></td></tr>
+  
+  <tr><td>BEAST Gu Feng</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/gu-feng" target="_blank" rel="noopener">Gu Feng</a></td><td>Other</td><td><code>tftflow:gu-feng</code></td></tr>
+  
+  <tr><td>Backstage Access</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/rb-jazz-mel-locke-duo" target="_blank" rel="noopener">Backstage Acces</a></td><td>A</td><td><code>lacasita:rb-jazz-mel-locke-duo</code></td></tr>
+  
+  <tr><td>Backstage Access</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">AURORA &gt; Lvl 8 push</a></td><td>A</td><td><code>metatft_pro:b1685a2a-95a0-4abf-9219-79bc4b684db8</code></td></tr>
+  
+  <tr><td>Backstage Access</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-backstage-access" target="_blank" rel="noopener">Backstage Access</a></td><td>A</td><td><code>tftacademy:set-19-backstage-access</code></td></tr>
+  
+  <tr><td>Backstage Access</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Jazz Renegades</a></td><td>A</td><td><code>tftactics:jazz-renegades</code></td></tr>
+  
+  <tr><td>Backstage Access</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Aurora Locke</a></td><td>A</td><td><code>tftcoaching:e2beb0z</code></td></tr>
+  
+  <tr><td>Backstage Access</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/alistar-aurora" target="_blank" rel="noopener">Alistar Aurora</a></td><td>Meta</td><td><code>tftflow:alistar-aurora</code></td></tr>
+  
+  <tr><td>Beach Beats</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/beach-partydd" target="_blank" rel="noopener">Big Waves Graves</a></td><td>B</td><td><code>lacasita:beach-partydd</code></td></tr>
+  
+  <tr><td>Beach Beats</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-beach-rock" target="_blank" rel="noopener">Beach Beats</a></td><td>B</td><td><code>tftacademy:set-19-beach-rock</code></td></tr>
+  
+  <tr><td>Beach Beats</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Beach Pop Renegades</a></td><td>A</td><td><code>tftactics:beach-pop-renegades</code></td></tr>
+  
+  <tr><td>Beach Beats</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Beach Pop</a></td><td>A</td><td><code>tftcoaching:8el0u52</code></td></tr>
+  
+  <tr><td>Beach Beats</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/beach-pop" target="_blank" rel="noopener">Beach Pop</a></td><td>Meta</td><td><code>tftflow:beach-pop</code></td></tr>
+  
+  <tr><td>Beach Pop Choreographers</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Beach Pop Choreographers</a></td><td>A</td><td><code>tftactics:beach-pop-choreographers</code></td></tr>
+  
+  <tr><td>Bitch Please</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/beach-graves" target="_blank" rel="noopener">Bitch Please</a></td><td>B</td><td><code>lacasita:beach-graves</code></td></tr>
+  
+  <tr><td>Bite Marks Elise</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/bite-marks-elise" target="_blank" rel="noopener">Bite Marks Elise</a></td><td>X</td><td><code>lacasita:bite-marks-elise</code></td></tr>
+  
+  <tr><td>Bite Marks Elise</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-bite-marks-elise" target="_blank" rel="noopener">Bite Marks Elise</a></td><td>X (C)</td><td><code>tftacademy:set-19-bite-marks-elise</code></td></tr>
+  
+  <tr><td>Bite Marks Elise</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Bite Marks</a></td><td>A</td><td><code>tftactics:bite-marks</code></td></tr>
+  
+  <tr><td>Bite Marks Elise</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/bite-marks-elise" target="_blank" rel="noopener">Bite Marks Elise</a></td><td>Other</td><td><code>tftflow:bite-marks-elise</code></td></tr>
+  
+  <tr><td>Candy-Sweet Lux</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/kda-genius-lux-reroll" target="_blank" rel="noopener">Candy-Sweet Lux</a></td><td>C</td><td><code>lacasita:kda-genius-lux-reroll</code></td></tr>
+  
+  <tr><td>Chordekaiser</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/legendary-nidalee-flex" target="_blank" rel="noopener">Nidakaiser</a></td><td>A</td><td><code>lacasita:legendary-nidalee-flex</code></td></tr>
+  
+  <tr><td>Chordekaiser</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-chordekaiser" target="_blank" rel="noopener">Chordekaiser</a></td><td>B</td><td><code>tftacademy:set-19-chordekaiser</code></td></tr>
+  
+  <tr><td>Chordekaiser</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/rb-pentakill" target="_blank" rel="noopener">R&amp;B Pentakill</a></td><td>Meta</td><td><code>tftflow:rb-pentakill</code></td></tr>
+  
+  <tr><td>Classic Rock Jhin</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/yummi-like-jhin" target="_blank" rel="noopener">Classic Rock Jhin</a></td><td>B</td><td><code>lacasita:yummi-like-jhin</code></td></tr>
+  
+  <tr><td>Classical Jhin</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/jazz-jhin-flex" target="_blank" rel="noopener">Jazz Jhin Flex</a></td><td>A</td><td><code>lacasita:jazz-jhin-flex</code></td></tr>
+  
+  <tr><td>Classical Jhin</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/classical-jhin" target="_blank" rel="noopener">Classical Jhin</a></td><td>Meta</td><td><code>tftflow:classical-jhin</code></td></tr>
+  
+  <tr><td>DIEGO</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/draven-viego" target="_blank" rel="noopener">Diego</a></td><td>B</td><td><code>lacasita:draven-viego</code></td></tr>
+  
+  <tr><td>DIEGO</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">DRAVEN &amp; VIEGO &gt; Lvl 7 reroll</a></td><td>B</td><td><code>metatft_pro:ff30365c-691e-4d94-8203-7cf0fffef2cf</code></td></tr>
+  
+  <tr><td>DIEGO</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-draven-viego" target="_blank" rel="noopener">DIEGO</a></td><td>B</td><td><code>tftacademy:set-19-draven-viego</code></td></tr>
+  
+  <tr><td>DIEGO</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Pentakill Trickshots</a></td><td>A</td><td><code>tftactics:pentakill-trickshots</code></td></tr>
+  
+  <tr><td>DIEGO</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Draven Viego Reroll</a></td><td>B</td><td><code>tftcoaching:zskknpo</code></td></tr>
+  
+  <tr><td>DIEGO</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/draven-viego" target="_blank" rel="noopener">Draven Viego</a></td><td>Other</td><td><code>tftflow:draven-viego</code></td></tr>
+  
+  <tr><td>DO IT, MALZAHAR!</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/do-it-malzahar" target="_blank" rel="noopener">DO IT, MALZAHAR!</a></td><td>B</td><td><code>lacasita:do-it-malzahar</code></td></tr>
+  
+  <tr><td>Dancin N Prancin Lillia</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/dancing-n-prancin" target="_blank" rel="noopener">Dancing&#39; n&#39; Prancin&#39;</a></td><td>X</td><td><code>lacasita:dancing-n-prancin</code></td></tr>
+  
+  <tr><td>Dancin N Prancin Lillia</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-dancin-n-prancin-lillia" target="_blank" rel="noopener">Dancin N Prancin Lillia</a></td><td>X (C)</td><td><code>tftacademy:set-19-dancin-n-prancin-lillia</code></td></tr>
+  
+  <tr><td>Dancin N Prancin Lillia</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Dancin&#39; n&#39; Prancin&#39;</a></td><td>A</td><td><code>tftactics:dancin-n-prancin</code></td></tr>
+  
+  <tr><td>Dancin N Prancin Lillia</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/dancin-n-prancin-lillia" target="_blank" rel="noopener">Dancin&#39; n&#39; Prancin&#39; Lillia</a></td><td>Other</td><td><code>tftflow:dancin-n-prancin-lillia</code></td></tr>
+  
+  <tr><td>Dig On This Jazz</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/dig-on-this-jazz" target="_blank" rel="noopener">Dig On This Jazz</a></td><td>A</td><td><code>lacasita:dig-on-this-jazz</code></td></tr>
+  
+  <tr><td>Dig On This Jazz</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-dig-on-this-jazz" target="_blank" rel="noopener">Dig On This Jazz</a></td><td>X (A)</td><td><code>tftacademy:set-19-dig-on-this-jazz</code></td></tr>
+  
+  <tr><td>Draven Kai&#39;Sa</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/max-cap-draaaaven" target="_blank" rel="noopener">Trick Shot Draven</a></td><td>A</td><td><code>lacasita:max-cap-draaaaven</code></td></tr>
+  
+  <tr><td>Draven Kai&#39;Sa</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-draven-kaisa" target="_blank" rel="noopener">Draven Kai&#39;Sa</a></td><td>A</td><td><code>tftacademy:set-19-draven-kaisa</code></td></tr>
+  
+  <tr><td>Draven Kai&#39;Sa</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Illbeats Trickshots</a></td><td>S</td><td><code>tftactics:illbeats-trickshots</code></td></tr>
+  
+  <tr><td>Draven Kai&#39;Sa</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/illbeats-draven" target="_blank" rel="noopener">Illbeats Draven</a></td><td>Meta</td><td><code>tftflow:illbeats-draven</code></td></tr>
+  
+  <tr><td>EDM Swiftstrikers</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">EDM Swiftstrikers</a></td><td>A</td><td><code>tftactics:edm-swiftstrikers</code></td></tr>
+  
+  <tr><td>Encore Ezreal</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/lucian" target="_blank" rel="noopener">EZ Lucian</a></td><td>C</td><td><code>lacasita:lucian</code></td></tr>
+  
+  <tr><td>Encore Ezreal</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">EZREAL &gt; Encore &gt; Lvl 6 reroll</a></td><td>D</td><td><code>metatft_pro:fbfdf89e-4792-415c-a861-87bed5bcf707</code></td></tr>
+  
+  <tr><td>Encore Ezreal</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-lucian-ez" target="_blank" rel="noopener">Encore Ezreal</a></td><td>C</td><td><code>tftacademy:set-19-lucian-ez</code></td></tr>
+  
+  <tr><td>Encore Ezreal</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Ezreal Lucian Reroll</a></td><td>B</td><td><code>tftcoaching:vfcyrap</code></td></tr>
+  
+  <tr><td>Encore Ezreal</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/encore-ezreal" target="_blank" rel="noopener">Encore Ezreal</a></td><td>Other</td><td><code>tftflow:encore-ezreal</code></td></tr>
+  
+  <tr><td>FIRE/STARTER</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/kda-duo" target="_blank" rel="noopener">K/DA</a></td><td>C</td><td><code>lacasita:kda-duo</code></td></tr>
+  
+  <tr><td>FIRE/STARTER</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-firestarter" target="_blank" rel="noopener">FIRE/STARTER</a></td><td>C</td><td><code>tftacademy:set-19-firestarter</code></td></tr>
+  
+  <tr><td>FIRE/STARTER</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">KDA Choreographers</a></td><td>A</td><td><code>tftactics:kda-choreographers</code></td></tr>
+  
+  <tr><td>Full Tanky Malzahar</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/full-tanky-malzahar" target="_blank" rel="noopener">Full Tanky Malzahar</a></td><td>B</td><td><code>lacasita:full-tanky-malzahar</code></td></tr>
+  
+  <tr><td>GNAR &gt; Juggernaut &gt; Lvl 5 reroll</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">GNAR &gt; Juggernaut &gt; Lvl 5 reroll</a></td><td>C</td><td><code>metatft_pro:7303b573-1f53-42f2-bb12-a19218b0e9b5</code></td></tr>
+  
+  <tr><td>Good Collab Camille</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/camille" target="_blank" rel="noopener">Good Collab Camille</a></td><td>D</td><td><code>lacasita:camille</code></td></tr>
+  
+  <tr><td>Goth Baddie</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/legendary-zeri-flex-v2" target="_blank" rel="noopener">Legendary Zeri Flex V1</a></td><td>A</td><td><code>lacasita:legendary-zeri-flex-v2</code></td></tr>
+  
+  <tr><td>Goth Baddie</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">ZERI &amp; MUNDO &gt; Lvl 9 push</a></td><td>A</td><td><code>metatft_pro:da803e85-b96c-453d-9a93-940a27a0bc37</code></td></tr>
+  
+  <tr><td>Goth Baddie</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-goth-baddie" target="_blank" rel="noopener">Goth Baddie</a></td><td>B</td><td><code>tftacademy:set-19-goth-baddie</code></td></tr>
+  
+  <tr><td>Goth Baddie</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Fast 9 Zeri</a></td><td>A</td><td><code>tftcoaching:u7bfrrl</code></td></tr>
+  
+  <tr><td>Goth Baddie</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/zeri-fast-9" target="_blank" rel="noopener">Zeri Fast 9</a></td><td>Other</td><td><code>tftflow:zeri-fast-9</code></td></tr>
+  
+  <tr><td>Goth Vladdies</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/classic-vladimir" target="_blank" rel="noopener">Jazz Vlad Max Cap</a></td><td>B</td><td><code>lacasita:classic-vladimir</code></td></tr>
+  
+  <tr><td>Goth Vladdies</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">VLADIMIR &amp; ZERI &gt; Lvl 9 push</a></td><td>A</td><td><code>metatft_pro:de243ab3-23f7-49dd-a37a-ea7f030e543f</code></td></tr>
+  
+  <tr><td>Goth Vladdies</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-vlad-romance" target="_blank" rel="noopener">Goth Vladdies</a></td><td>B</td><td><code>tftacademy:set-19-vlad-romance</code></td></tr>
+  
+  <tr><td>Goth Vladdies</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Fast 9 Zeri Vlad</a></td><td>A</td><td><code>tftcoaching:4aflijx</code></td></tr>
+  
+  <tr><td>He&#39;s Electric Kennen</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/hero-augment-kennen" target="_blank" rel="noopener">Hero Augment Kennen</a></td><td>X</td><td><code>lacasita:hero-augment-kennen</code></td></tr>
+  
+  <tr><td>He&#39;s Electric Kennen</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-hes-electric-kennen" target="_blank" rel="noopener">He&#39;s Electric Kennen</a></td><td>X (B)</td><td><code>tftacademy:set-19-hes-electric-kennen</code></td></tr>
+  
+  <tr><td>He&#39;s Electric Kennen</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">He&#39;s Electric</a></td><td>A</td><td><code>tftactics:he-s-electric</code></td></tr>
+  
+  <tr><td>He&#39;s Electric Kennen</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/hes-electric-kennen" target="_blank" rel="noopener">He&#39;s Electric Kennen</a></td><td>Other</td><td><code>tftflow:hes-electric-kennen</code></td></tr>
+  
+  <tr><td>Heartsteel Aphelios</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/max-heartsteel" target="_blank" rel="noopener">Max Heartsteel</a></td><td>B</td><td><code>lacasita:max-heartsteel</code></td></tr>
+  
+  <tr><td>Heartsteel Aphelios</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">APHELIOS &gt; Heartsteel &gt; Lvl 9</a></td><td>D</td><td><code>metatft_pro:eabd427b-87d2-4cf2-8d41-f536fe1858ed</code></td></tr>
+  
+  <tr><td>Heartsteel Aphelios</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-heartsteel" target="_blank" rel="noopener">Heartsteel Aphelios</a></td><td>B</td><td><code>tftacademy:set-19-heartsteel</code></td></tr>
+  
+  <tr><td>Heartsteel Aphelios</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Heartsteel</a></td><td>A</td><td><code>tftactics:heartsteel</code></td></tr>
+  
+  <tr><td>Heartsteel Aphelios</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/heartsteel" target="_blank" rel="noopener">Heartsteel</a></td><td>Other</td><td><code>tftflow:heartsteel</code></td></tr>
+  
+  <tr><td>Heartsteel Malzahar</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/heartsteel-malzahar" target="_blank" rel="noopener">Heartsteel Malzahar</a></td><td>B</td><td><code>lacasita:heartsteel-malzahar</code></td></tr>
+  
+  <tr><td>Heartsteel Managers</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Heartsteel Managers</a></td><td>A</td><td><code>tftactics:heartsteel-managers</code></td></tr>
+  
+  <tr><td>How to play Double Trouble V1</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/how-to-play-double-trouble-v2" target="_blank" rel="noopener">How to play Double Trouble V1</a></td><td>X</td><td><code>lacasita:how-to-play-double-trouble-v2</code></td></tr>
+  
+  <tr><td>How to play Double Trouble V2</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/how-to-play-double-trouble-v1" target="_blank" rel="noopener">How to play Double Trouble V2</a></td><td>X</td><td><code>lacasita:how-to-play-double-trouble-v1</code></td></tr>
+  
+  <tr><td>Hyperpop Reroll</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/ziggy-ziggs-seraphine" target="_blank" rel="noopener">Ziggy-Ziggs Seraphine</a></td><td>A</td><td><code>lacasita:ziggy-ziggs-seraphine</code></td></tr>
+  
+  <tr><td>Hyperpop Reroll</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">ZIGGS &gt; Hyperpop &gt; Lvl 5 &amp; 6 reroll</a></td><td>B</td><td><code>metatft_pro:c69f59bc-9e77-407f-8414-2f855d336d90</code></td></tr>
+  
+  <tr><td>Hyperpop Reroll</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll" target="_blank" rel="noopener">Hyperpop Reroll</a></td><td>B</td><td><code>tftacademy:set-19-hyperpop-reroll</code></td></tr>
+  
+  <tr><td>Hyperpop Reroll</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Hyperpop Arcanists</a></td><td>A</td><td><code>tftactics:hyperpop-arcanists</code></td></tr>
+  
+  <tr><td>Hyperpop Reroll</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Hyperpop</a></td><td>A</td><td><code>tftcoaching:0xz0tlu</code></td></tr>
+  
+  <tr><td>Hyperpop Reroll</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/hyperpop-reroll" target="_blank" rel="noopener">Hyperpop Reroll</a></td><td>Meta</td><td><code>tftflow:hyperpop-reroll</code></td></tr>
+  
+  <tr><td>I LOVE U-NARA</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/i-love-u-yunara" target="_blank" rel="noopener">I LOVE U-NARA</a></td><td>D</td><td><code>lacasita:i-love-u-yunara</code></td></tr>
+  
+  <tr><td>Ionic Spark</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/full-ionic-spark" target="_blank" rel="noopener">Full Ionic Spark</a></td><td>B</td><td><code>lacasita:full-ionic-spark</code></td></tr>
+  
+  <tr><td>Ionic Spark</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">JINX &gt; Ionic Spark &gt; Lvl 8 push</a></td><td>B</td><td><code>metatft_pro:4544df72-01e5-46a9-ba49-fc47a4ccae63</code></td></tr>
+  
+  <tr><td>Ionic Spark</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-ionic-spark" target="_blank" rel="noopener">Ionic Spark</a></td><td>B</td><td><code>tftacademy:set-19-ionic-spark</code></td></tr>
+  
+  <tr><td>Ionic Spark</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Ionic Spark Hitmakers</a></td><td>A</td><td><code>tftactics:ionic-spark-hitmakers</code></td></tr>
+  
+  <tr><td>Ionic Spark</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/ionic-spark" target="_blank" rel="noopener">Ionic Spark</a></td><td>Other</td><td><code>tftflow:ionic-spark</code></td></tr>
+  
+  <tr><td>Ionic Spark Renegades</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Ionic Spark Renegades</a></td><td>A</td><td><code>tftactics:ionic-spark-renegades</code></td></tr>
+  
+  <tr><td>JAXDD</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/edm-jax" target="_blank" rel="noopener">JAXD</a></td><td>A</td><td><code>lacasita:edm-jax</code></td></tr>
+  
+  <tr><td>JAXDD</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">JAX &gt; Bodyguards &gt; Lvl 6 reroll</a></td><td>A</td><td><code>metatft_pro:061fad04-5f48-4b41-ba38-02bcd2606185</code></td></tr>
+  
+  <tr><td>JAXDD</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-jaxdd" target="_blank" rel="noopener">JAXDD</a></td><td>S</td><td><code>tftacademy:set-19-jaxdd</code></td></tr>
+  
+  <tr><td>JAXDD</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">EDM Bodyguards</a></td><td>A</td><td><code>tftactics:edm-bodyguards</code></td></tr>
+  
+  <tr><td>JAXDD</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Jax Seraphine</a></td><td>A</td><td><code>tftcoaching:xwr8jwx</code></td></tr>
+  
+  <tr><td>JAXDD</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/jax-seraphine-reroll" target="_blank" rel="noopener">Jax Seraphine Reroll</a></td><td>Default</td><td><code>tftflow:jax-seraphine-reroll</code></td></tr>
+  
+  <tr><td>Jazz Jhin</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/classical-rb" target="_blank" rel="noopener">Classical R&amp;B</a></td><td>B</td><td><code>lacasita:classical-rb</code></td></tr>
+  
+  <tr><td>Jazz Jhin</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">JHIN &gt; Classical &gt; Lvl 8 push</a></td><td>B</td><td><code>metatft_pro:8b50da66-f564-492f-b91d-b739c8c0c30f</code></td></tr>
+  
+  <tr><td>Jazz Jhin</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-jhin-flex" target="_blank" rel="noopener">Jazz Jhin</a></td><td>B</td><td><code>tftacademy:set-19-jhin-flex</code></td></tr>
+  
+  <tr><td>Jazz Jhin</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Classical Encore</a></td><td>S</td><td><code>tftactics:classical-encore</code></td></tr>
+  
+  <tr><td>Jazz Jhin</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Jazz Jhin</a></td><td>B</td><td><code>tftcoaching:cnbvbh3</code></td></tr>
+  
+  <tr><td>Jazz Jinx Yuumi</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/jinx-jazz" target="_blank" rel="noopener">Jazz Jinx</a></td><td>A</td><td><code>lacasita:jinx-jazz</code></td></tr>
+  
+  <tr><td>Jazz Jinx Yuumi</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">JINX or Yuumi as main carry &gt; Jazz &gt; Lvl 8 push</a></td><td>B</td><td><code>metatft_pro:443985b2-1deb-42ba-91c3-19ec08ad1774</code></td></tr>
+  
+  <tr><td>Jazz Jinx Yuumi</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-ionic-spazz" target="_blank" rel="noopener">Jazz Jinx Yuumi</a></td><td>B</td><td><code>tftacademy:set-19-ionic-spazz</code></td></tr>
+  
+  <tr><td>Jazz Jinx Yuumi</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Jazz Hitmakers</a></td><td>A</td><td><code>tftactics:jazz-hitmakers</code></td></tr>
+  
+  <tr><td>Jazz Jinx Yuumi</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Jazz Jinx</a></td><td>B</td><td><code>tftcoaching:n81f2sp</code></td></tr>
+  
+  <tr><td>Jazz Jinx Yuumi</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/ionic-jazz" target="_blank" rel="noopener">Ionic Jazz</a></td><td>Meta</td><td><code>tftflow:ionic-jazz</code></td></tr>
+  
+  <tr><td>Jazz Swiftstrikers</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Jazz Swiftstrikers</a></td><td>A</td><td><code>tftactics:jazz-swiftstrikers</code></td></tr>
+  
+  <tr><td>Jazz Vayne</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/jazz-vayne" target="_blank" rel="noopener">Jazz Vayne</a></td><td>A</td><td><code>lacasita:jazz-vayne</code></td></tr>
+  
+  <tr><td>Jazz Vayne</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-jazz-vayne" target="_blank" rel="noopener">Jazz Vayne</a></td><td>B</td><td><code>tftacademy:set-19-jazz-vayne</code></td></tr>
+  
+  <tr><td>Juggernaut Yummi</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/juggernatu-is-back" target="_blank" rel="noopener">Juggernaut Yummi</a></td><td>C</td><td><code>lacasita:juggernatu-is-back</code></td></tr>
+  
+  <tr><td>K/DA RE/ROLL</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/full-potencial-reroll-kda" target="_blank" rel="noopener">K/DA Reroll</a></td><td>B</td><td><code>lacasita:full-potencial-reroll-kda</code></td></tr>
+  
+  <tr><td>K/DA RE/ROLL</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">NEEKO &gt; K/DA &gt; Lvl 5 &amp; 6 reroll</a></td><td>B</td><td><code>metatft_pro:6d971408-19f1-494b-9444-db863f51d8cc</code></td></tr>
+  
+  <tr><td>K/DA RE/ROLL</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-kda-reroll" target="_blank" rel="noopener">K/DA RE/ROLL</a></td><td>B</td><td><code>tftacademy:set-19-kda-reroll</code></td></tr>
+  
+  <tr><td>K/DA RE/ROLL</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">KDA Prodigies</a></td><td>A</td><td><code>tftactics:kda-prodigies</code></td></tr>
+  
+  <tr><td>K/DA RE/ROLL</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">KDA Reroll</a></td><td>A</td><td><code>tftcoaching:tvgbxgb</code></td></tr>
+  
+  <tr><td>K/DA RE/ROLL</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/k-da-reroll" target="_blank" rel="noopener">K/DA Reroll</a></td><td>Meta</td><td><code>tftflow:k-da-reroll</code></td></tr>
+  
+  <tr><td>KAI&#39;SA &gt; Lvl 7 reroll</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">KAI&#39;SA &gt; Lvl 7 reroll</a></td><td>B</td><td><code>metatft_pro:b9f12477-6ddf-4d8f-8bb1-f4909a1499cf</code></td></tr>
+  
+  <tr><td>Karthus Juggs</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/karthus-juggernaut" target="_blank" rel="noopener">Karthus Juggernaut</a></td><td>C</td><td><code>lacasita:karthus-juggernaut</code></td></tr>
+  
+  <tr><td>Karthus Juggs</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-jugg-karthus" target="_blank" rel="noopener">Karthus Juggs</a></td><td>C</td><td><code>tftacademy:set-19-jugg-karthus</code></td></tr>
+  
+  <tr><td>Karthus Juggs</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Pentakill Arcanists</a></td><td>A</td><td><code>tftactics:pentakill-arcanists</code></td></tr>
+  
+  <tr><td>Karthus Juggs</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/karthus-reroll" target="_blank" rel="noopener">Karthus Reroll</a></td><td>Other</td><td><code>tftflow:karthus-reroll</code></td></tr>
+  
+  <tr><td>Kaynarina</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/your-strongest-kayn" target="_blank" rel="noopener">Kaynarina</a></td><td>C</td><td><code>lacasita:your-strongest-kayn</code></td></tr>
+  
+  <tr><td>Kaynarina</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">Kayn &gt; EARLY LEARNINGS &gt; lvl 5 reroll</a></td><td>D</td><td><code>metatft_pro:69b53ec7-4630-4725-8467-44a554147b20</code></td></tr>
+  
+  <tr><td>Kaynarina</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-kaynarina" target="_blank" rel="noopener">Kaynarina</a></td><td>C</td><td><code>tftacademy:set-19-kaynarina</code></td></tr>
+  
+  <tr><td>Klap&#39;Sante</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/klapsante" target="_blank" rel="noopener">Klap&#39;Sante</a></td><td>C</td><td><code>lacasita:klapsante</code></td></tr>
+  
+  <tr><td>Lifeguard on Duty</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Lifeguard on Duty</a></td><td>A</td><td><code>tftactics:lifeguard-on-duty</code></td></tr>
+  
+  <tr><td>Lifeguard on Duty Renekton</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/ashcrocodile-reroll" target="_blank" rel="noopener">Bombardino Crocodilo</a></td><td>X</td><td><code>lacasita:ashcrocodile-reroll</code></td></tr>
+  
+  <tr><td>Lifeguard on Duty Renekton</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">RENEKTON Hero &gt; Lifeguard on Duty &gt; Lvl 6 reroll</a></td><td>C</td><td><code>metatft_pro:f9b84747-cc05-4c4d-bbf2-d55f8564c283</code></td></tr>
+  
+  <tr><td>Lifeguard on Duty Renekton</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-lifeguard-on-duty-renekton" target="_blank" rel="noopener">Lifeguard on Duty Renekton</a></td><td>X (B)</td><td><code>tftacademy:set-19-lifeguard-on-duty-renekton</code></td></tr>
+  
+  <tr><td>Lifeguard on Duty Renekton</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/lifeguard-on-duty-renekton" target="_blank" rel="noopener">Lifeguard on Duty Renekton</a></td><td>Other</td><td><code>tftflow:lifeguard-on-duty-renekton</code></td></tr>
+  
+  <tr><td>Malzahar Prodigy</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/prodigy-malzahar" target="_blank" rel="noopener">Prodigy Malzahar</a></td><td>B</td><td><code>lacasita:prodigy-malzahar</code></td></tr>
+  
+  <tr><td>Malzahar Prodigy</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">MALZAHAR &gt; Lvl 7 reroll or 9 push for Baron</a></td><td>C</td><td><code>metatft_pro:9ba71cea-c8de-47fc-90b0-b7d8610756de</code></td></tr>
+  
+  <tr><td>Malzahar Prodigy</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-malzahar-prodigy" target="_blank" rel="noopener">Malzahar Prodigy</a></td><td>B</td><td><code>tftacademy:set-19-malzahar-prodigy</code></td></tr>
+  
+  <tr><td>Malzahar Prodigy</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Composer Prodigies</a></td><td>A</td><td><code>tftactics:composer-prodigies</code></td></tr>
+  
+  <tr><td>Malzahar Prodigy</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Malzahar Reroll</a></td><td>B</td><td><code>tftcoaching:fj5ofoi</code></td></tr>
+  
+  <tr><td>Malzahar Prodigy</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/malzahar-reroll-3" target="_blank" rel="noopener">Malzahar Reroll</a></td><td>Meta</td><td><code>tftflow:malzahar-reroll-3</code></td></tr>
+  
+  <tr><td>Max Cap Slayers</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/heartsteel-yone" target="_blank" rel="noopener">Max Cap Slayers</a></td><td>D</td><td><code>lacasita:heartsteel-yone</code></td></tr>
+  
+  <tr><td>Max Cap Slayers</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Heartsteel Slayers</a></td><td>A</td><td><code>tftactics:heartsteel-slayers</code></td></tr>
+  
+  <tr><td>PentaKayle</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/too-fast-kayle-v1" target="_blank" rel="noopener">Full Penta Kill Kayle</a></td><td>B</td><td><code>lacasita:too-fast-kayle-v1</code></td></tr>
+  
+  <tr><td>PentaKayle</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-pentakayle" target="_blank" rel="noopener">PentaKayle</a></td><td>B</td><td><code>tftacademy:set-19-pentakayle</code></td></tr>
+  
+  <tr><td>PentaKayle</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Pentakill</a></td><td>A</td><td><code>tftactics:pentakill</code></td></tr>
+  
+  <tr><td>PentaKayle</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">7 Pentakill</a></td><td>C</td><td><code>tftcoaching:vvrenfm</code></td></tr>
+  
+  <tr><td>PentaKayle</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/pentakill" target="_blank" rel="noopener">Pentakill</a></td><td>Other</td><td><code>tftflow:pentakill</code></td></tr>
+  
+  <tr><td>Punch Line Sett</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/punch-line-sett" target="_blank" rel="noopener">Punch Line Sett</a></td><td>X</td><td><code>lacasita:punch-line-sett</code></td></tr>
+  
+  <tr><td>Punch Line Sett</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">SETT Hero &gt; Punch Line &gt; Lvl 5 reroll</a></td><td>C</td><td><code>metatft_pro:643e86cc-a13c-4629-8d49-b53c5edfc6b9</code></td></tr>
+  
+  <tr><td>Punch Line Sett</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-punch-line-sett" target="_blank" rel="noopener">Punch Line Sett</a></td><td>X (C)</td><td><code>tftacademy:set-19-punch-line-sett</code></td></tr>
+  
+  <tr><td>Punch Line Sett</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Punch Line</a></td><td>A</td><td><code>tftactics:punch-line</code></td></tr>
+  
+  <tr><td>Punch Line Sett</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/punch-line-sett" target="_blank" rel="noopener">Punch Line Sett</a></td><td>Other</td><td><code>tftflow:punch-line-sett</code></td></tr>
+  
+  <tr><td>R&amp;B Arcanists</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">R&amp;B Arcanists</a></td><td>A</td><td><code>tftactics:r-b-arcanists</code></td></tr>
+  
+  <tr><td>ReneGraves</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">GRAVES &gt; Lvl 8</a></td><td>C</td><td><code>metatft_pro:cc431d9d-787b-4578-9928-ce2bb7af9e54</code></td></tr>
+  
+  <tr><td>ReneGraves</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-graves-juggs" target="_blank" rel="noopener">ReneGraves</a></td><td>C</td><td><code>tftacademy:set-19-graves-juggs</code></td></tr>
+  
+  <tr><td>Renegade Reroll</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/qiyana-special-rng-v1" target="_blank" rel="noopener">RNG Qiyana Reroll</a></td><td>A</td><td><code>lacasita:qiyana-special-rng-v1</code></td></tr>
+  
+  <tr><td>Renegade Reroll</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">QIYANA &gt; Lvl 6 reroll</a></td><td>A</td><td><code>metatft_pro:b0eacfb6-816e-40c5-bccd-d485bee56797</code></td></tr>
+  
+  <tr><td>Renegade Reroll</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-samira-qiyana" target="_blank" rel="noopener">Renegade Reroll</a></td><td>A</td><td><code>tftacademy:set-19-samira-qiyana</code></td></tr>
+  
+  <tr><td>Renegade Reroll</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">True Damage Renegades</a></td><td>S</td><td><code>tftactics:true-damage-renegades</code></td></tr>
+  
+  <tr><td>Renegade Reroll</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Qiyana Reroll</a></td><td>A</td><td><code>tftcoaching:l8rtw8s</code></td></tr>
+  
+  <tr><td>Renegade Reroll</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/renegade-reroll" target="_blank" rel="noopener">Renegade Reroll</a></td><td>Default</td><td><code>tftflow:renegade-reroll</code></td></tr>
+  
+  <tr><td>Rock Idol</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/full-rock" target="_blank" rel="noopener">Full Rock</a></td><td>C</td><td><code>lacasita:full-rock</code></td></tr>
+  
+  <tr><td>Rock Idol</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-rock-idol" target="_blank" rel="noopener">Rock Idol</a></td><td>C</td><td><code>tftacademy:set-19-rock-idol</code></td></tr>
+  
+  <tr><td>Rock Idol</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Rock Trickshots</a></td><td>A</td><td><code>tftactics:rock-trickshots</code></td></tr>
+  
+  <tr><td>Rock Idol</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">7 Rock</a></td><td>C</td><td><code>tftcoaching:4tjdndg</code></td></tr>
+  
+  <tr><td>Rock Idol</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/rock" target="_blank" rel="noopener">Rock</a></td><td>Other</td><td><code>tftflow:rock</code></td></tr>
+  
+  <tr><td>Sad Sax</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/bardxophone" target="_blank" rel="noopener">Bardxophone</a></td><td>C</td><td><code>lacasita:bardxophone</code></td></tr>
+  
+  <tr><td>Sad Sax</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">BARD &gt; Lvl 7 reroll</a></td><td>C</td><td><code>metatft_pro:6c6d4527-5dc4-4961-be0c-3283022ffb95</code></td></tr>
+  
+  <tr><td>Sad Sax</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-sad-sax" target="_blank" rel="noopener">Sad Sax</a></td><td>C</td><td><code>tftacademy:set-19-sad-sax</code></td></tr>
+  
+  <tr><td>Sad Senna</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/heartsteel-senna" target="_blank" rel="noopener">Sad Senna</a></td><td>B</td><td><code>lacasita:heartsteel-senna</code></td></tr>
+  
+  <tr><td>Sad Senna</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">SENNA &gt; Lvl 7 reroll</a></td><td>B</td><td><code>metatft_pro:77323efa-23e1-47d6-83bf-2a07affbc642</code></td></tr>
+  
+  <tr><td>Sad Senna</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-sad-senna" target="_blank" rel="noopener">Sad Senna</a></td><td>B</td><td><code>tftacademy:set-19-sad-senna</code></td></tr>
+  
+  <tr><td>Sad Senna</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">True Damage Hitmakers</a></td><td>A</td><td><code>tftactics:true-damage-hitmakers</code></td></tr>
+  
+  <tr><td>Sad Senna</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/senna-reroll-4" target="_blank" rel="noopener">Senna Reroll</a></td><td>Other</td><td><code>tftflow:senna-reroll-4</code></td></tr>
+  
+  <tr><td>Samira IQ</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/samira-iq" target="_blank" rel="noopener">Samira IQ</a></td><td>C</td><td><code>lacasita:samira-iq</code></td></tr>
+  
+  <tr><td>Senna Reroll</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Senna Reroll</a></td><td>C</td><td><code>tftcoaching:tlr3uqs</code></td></tr>
+  
+  <tr><td>Slayer Viego</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/briaar-viego-duo" target="_blank" rel="noopener">Slayers Reroll</a></td><td>B</td><td><code>lacasita:briaar-viego-duo</code></td></tr>
+  
+  <tr><td>Slayer Viego</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">VIEGO &gt; Lvl 7 reroll</a></td><td>B</td><td><code>metatft_pro:d8fb6489-1ffc-4c9d-8769-f7e461acc6b0</code></td></tr>
+  
+  <tr><td>Slayer Viego</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-slayer-viego" target="_blank" rel="noopener">Slayer Viego</a></td><td>B</td><td><code>tftacademy:set-19-slayer-viego</code></td></tr>
+  
+  <tr><td>Slayer Viego</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Choreography Slayers</a></td><td>A</td><td><code>tftactics:choreography-slayers</code></td></tr>
+  
+  <tr><td>Slayer Viego</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Slayer Reroll</a></td><td>B</td><td><code>tftcoaching:j92xb92</code></td></tr>
+  
+  <tr><td>Slayer Viego</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/emo-slayers" target="_blank" rel="noopener">Emo Slayers</a></td><td>Meta</td><td><code>tftflow:emo-slayers</code></td></tr>
+  
+  <tr><td>Sona Max Cap</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/im-a-dj" target="_blank" rel="noopener">I&#39;m a DJ!</a></td><td>A</td><td><code>lacasita:im-a-dj</code></td></tr>
+  
+  <tr><td>Sona Max Cap</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-sona-max-cap" target="_blank" rel="noopener">Sona Max Cap</a></td><td>B</td><td><code>tftacademy:set-19-sona-max-cap</code></td></tr>
+  
+  <tr><td>Sona Max Cap</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/sona-max-cap" target="_blank" rel="noopener">Sona Max Cap</a></td><td>Meta</td><td><code>tftflow:sona-max-cap</code></td></tr>
+  
+  <tr><td>Swiftstriker Graves</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/juggernaut-graves" target="_blank" rel="noopener">Juggernaut Graves</a></td><td>B</td><td><code>lacasita:juggernaut-graves</code></td></tr>
+  
+  <tr><td>Swiftstriker Graves</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-swiftstriker-graves" target="_blank" rel="noopener">Swiftstriker Graves</a></td><td>B</td><td><code>tftacademy:set-19-swiftstriker-graves</code></td></tr>
+  
+  <tr><td>Swiftstriker Graves</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Rock Swiftstrikers</a></td><td>A</td><td><code>tftactics:rock-swiftstrikers</code></td></tr>
+  
+  <tr><td>Swiftstriker Kayle</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/too-fast-kayle" target="_blank" rel="noopener">Too fast Kayle</a></td><td>A</td><td><code>lacasita:too-fast-kayle</code></td></tr>
+  
+  <tr><td>Swiftstriker Kayle</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">KAYLE &gt; Lvl 8 push</a></td><td>S</td><td><code>metatft_pro:1058b554-4969-4312-b56e-f101f4f961fd</code></td></tr>
+  
+  <tr><td>Swiftstriker Kayle</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-jazz-pentakill" target="_blank" rel="noopener">Swiftstriker Kayle</a></td><td>A</td><td><code>tftacademy:set-19-jazz-pentakill</code></td></tr>
+  
+  <tr><td>Swiftstriker Kayle</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Pentakill Swiftstrikers</a></td><td>S</td><td><code>tftactics:pentakill-swiftstrikers</code></td></tr>
+  
+  <tr><td>Swiftstriker Kayle</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">Jazz Kayle</a></td><td>A</td><td><code>tftcoaching:yf1mop8</code></td></tr>
+  
+  <tr><td>Swiftstriker Kayle</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/jazz-kayle" target="_blank" rel="noopener">Jazz Kayle</a></td><td>Default</td><td><code>tftflow:jazz-kayle</code></td></tr>
+  
+  <tr><td>Tibbers, I Can&#39;t See the Stage Annie</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/tibbers-i-cant-see-this-stage" target="_blank" rel="noopener">Tibbers! I Can&#39;t see this stage</a></td><td>X</td><td><code>lacasita:tibbers-i-cant-see-this-stage</code></td></tr>
+  
+  <tr><td>Tibbers, I Can&#39;t See the Stage Annie</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-tibbers-i-cant-see-the-stage-annie" target="_blank" rel="noopener">Tibbers, I Can&#39;t See the Stage Annie</a></td><td>X (C)</td><td><code>tftacademy:set-19-tibbers-i-cant-see-the-stage-annie</code></td></tr>
+  
+  <tr><td>Tibbers, I Can&#39;t See the Stage Annie</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Tibbers! I Can&#39;t See the Stage</a></td><td>A</td><td><code>tftactics:tibbers-i-can-t-see-the-stage</code></td></tr>
+  
+  <tr><td>Tibbers, I Can&#39;t See the Stage Annie</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/tibbers-i-cant-see-the-stage" target="_blank" rel="noopener">Tibbers! I Can&#39;t See the Stage</a></td><td>Other</td><td><code>tftflow:tibbers-i-cant-see-the-stage</code></td></tr>
+  
+  <tr><td>Together on the beach</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/hyper-pop-roll" target="_blank" rel="noopener">Together on the beach</a></td><td>D</td><td><code>lacasita:hyper-pop-roll</code></td></tr>
+  
+  <tr><td>Trickshot Draven</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">KDA Trickshots</a></td><td>A</td><td><code>tftactics:kda-trickshots</code></td></tr>
+  
+  <tr><td>Trickshot Draven</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/trickshot-draven" target="_blank" rel="noopener">Trickshot Draven</a></td><td>Other</td><td><code>tftflow:trickshot-draven</code></td></tr>
+  
+  <tr><td>Trickshot Juggs</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/full-rock-music-idol" target="_blank" rel="noopener">Juggernaut Vayne</a></td><td>A</td><td><code>lacasita:full-rock-music-idol</code></td></tr>
+  
+  <tr><td>Trickshot Juggs</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-ad-juggs-vayne" target="_blank" rel="noopener">Trickshot Juggs</a></td><td>A</td><td><code>tftacademy:set-19-ad-juggs-vayne</code></td></tr>
+  
+  <tr><td>Trickshot Juggs</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">4 Trickshot 4 Juggernaut</a></td><td>A</td><td><code>tftcoaching:wundejn</code></td></tr>
+  
+  <tr><td>True Damage Cashout</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/pain-into-passion-augment" target="_blank" rel="noopener">Pain into Pass</a></td><td>D</td><td><code>lacasita:pain-into-passion-augment</code></td></tr>
+  
+  <tr><td>True Damage Cashout</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-gu-damage" target="_blank" rel="noopener">True Damage Cashout</a></td><td>C</td><td><code>tftacademy:set-19-gu-damage</code></td></tr>
+  
+  <tr><td>True Damage Cashout</td><td>tftcoaching</td><td><a href="https://tft-coaching.com/tierlist" target="_blank" rel="noopener">True Damage Cashout</a></td><td>B</td><td><code>tftcoaching:smq0wco</code></td></tr>
+  
+  <tr><td>Varmille Reroll</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/jazz-and-friends" target="_blank" rel="noopener">Varmille Reroll</a></td><td>D</td><td><code>lacasita:jazz-and-friends</code></td></tr>
+  
+  <tr><td>Vayne Graves</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/graves-vayne" target="_blank" rel="noopener">An expensive composition</a></td><td>A</td><td><code>lacasita:graves-vayne</code></td></tr>
+  
+  <tr><td>Vayne Graves</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">VAYNE &gt; Lvl 8 push</a></td><td>S</td><td><code>metatft_pro:ff95c292-461b-4567-9382-721f8eff74fc</code></td></tr>
+  
+  <tr><td>Vayne Graves</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-vayne-graves" target="_blank" rel="noopener">Vayne Graves</a></td><td>A</td><td><code>tftacademy:set-19-vayne-graves</code></td></tr>
+  
+  <tr><td>Vayne Graves</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Beach Pop Juggernauts</a></td><td>S</td><td><code>tftactics:beach-pop-juggernauts</code></td></tr>
+  
+  <tr><td>Vayne Graves</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/juggernaut-trickshots" target="_blank" rel="noopener">Juggernaut Trickshots</a></td><td>Default</td><td><code>tftflow:juggernaut-trickshots</code></td></tr>
+  
+  <tr><td>Xayah Flex</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/xayah-flex" target="_blank" rel="noopener">Xayah Flex</a></td><td>B</td><td><code>lacasita:xayah-flex</code></td></tr>
+  
+  <tr><td>Xayah Flex</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">XAYAH &gt; Gu Feng &gt; Lvl 8 push</a></td><td>A</td><td><code>metatft_pro:79be2a78-9549-4f2f-a444-26f34b1a694c</code></td></tr>
+  
+  <tr><td>Xayah Flex</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-xayah-flex" target="_blank" rel="noopener">Xayah Flex</a></td><td>B</td><td><code>tftacademy:set-19-xayah-flex</code></td></tr>
+  
+</table>
+</div>
+
+</main>
+<footer>
+  Personal use only. Compiled from public guides and game statistics: <a href="review.html">data, credits and method</a>.
+  Game data: Riot Data Dragon. Not endorsed by Riot Games. Figures are computed by plain code; the advice of the main comps is written with Claude from these figures, once per patch.
+</footer>
+<script>
+(function () {                     // "Updated 3 hours ago", as on TFT Academy
+  var el = document.getElementById('updated'), t = Date.parse(el && el.dataset.iso);
+  if (!t) return;
+  var m = Math.round((Date.now() - t) / 60000), txt;
+  if (m < 1) txt = 'just now';
+  else if (m < 60) txt = m + ' minute' + (m > 1 ? 's' : '') + ' ago';
+  else if (m < 48 * 60) { var h = Math.round(m / 60); txt = h + ' hour' + (h > 1 ? 's' : '') + ' ago'; }
+  else { var d = Math.round(m / 1440); txt = d + ' days ago'; }
+  el.textContent = 'Updated ' + txt;
+})();
+</script>
+</body>
+</html>
