@@ -10,8 +10,8 @@
 <body>
 <main class="wrap">
   <div class="infobox">
-    <span class="pill">Patch 19.2</span>
-    <span class="pill" id="updated" data-iso="2026-12-20T01:03:55+00:00" title="2026-12-20 01:03 UTC">Updated 2026-12-20 01:03 UTC</span>
+    <span class="pill">Patch 19.2b</span>
+    <span class="pill" id="updated" data-iso="2026-12-20T13:46:09+00:00" title="2026-12-20 13:46 UTC">Updated 2026-12-20 13:46 UTC</span>
     
     
   </div>
@@ -36,9 +36,10 @@
   <li><b>Board.</b> Every site and the games vote for champions; the winner is the real board (a site's, or one played
   in games) with the most votes, never a mix nobody plays. 3 stars: same vote.</li>
   <li><b>Positions.</b> The cells players use most in games of every rank (MetaTFT); the sites' boards settle close calls.</li>
-  <li><b>Written advice.</b> 25 comps have their advice (summary, stage 2, what matters, mistake to
-  avoid) written by hand with Claude on 2026-12-19, after reading their figures. It is shown for this patch only. The other comps show what the code finds.</li>
-  <li><b>Sample.</b> Builds and comps: the whole patch, hotfixes included. Comp averages are Diamond+; builds add the games of every
+  <li><b>Written advice.</b> 26 comps have their advice (summary, stage 2, what matters, mistake to
+  avoid) written by hand with Claude on 2026-12-20, after reading their figures. It is shown for this patch only. The other comps show what the code finds.</li>
+  <li><b>Sample.</b> Builds and comps: the games since the last hotfix once there are enough (about a day), else those before it.
+  The detail of each comp (levels, rolls, boards) covers the last days, so it can still hold games from before. Comp averages are Diamond+; builds add the games of every
   rank on every server (about 25 times more), which count less than as many Diamond+ games.</li>
   <li><b>Too rare.</b> A build under 200 games, or under 2% of the champion's builds in the comp, is never recommended. It still
   shows when you filter by item, with its number of games in orange.</li>
@@ -99,7 +100,7 @@
   <tr class="ok">
     <td><a href="https://lacasitadeltft.com/tierlist/comps" target="_blank" rel="noopener">La Casita del TFT</a></td>
     <td>ok</td>
-    <td>66</td><td>19.2b</td><td>2026-12-19 12:12</td>
+    <td>66</td><td>19.2b</td><td>2026-12-20 12:39</td>
     <td>×1.0</td>
     <td><pre></pre></td>
   </tr>
@@ -107,7 +108,7 @@
   <tr class="ok">
     <td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">MetaTFT Pro Comps</a></td>
     <td>ok</td>
-    <td>30</td><td></td><td>2026-12-19 11:26</td>
+    <td>30</td><td></td><td>2026-12-20 11:46</td>
     <td>×1.0</td>
     <td><pre>dangling entry 6cb04ffe-6967-46fc-b766-bfb1e8ad36df (tier=None) skipped</pre></td>
   </tr>
@@ -115,7 +116,7 @@
   <tr class="ok">
     <td><a href="https://tftacademy.com/tierlist/comps" target="_blank" rel="noopener">TFT Academy</a></td>
     <td>ok</td>
-    <td>48</td><td></td><td>2026-12-19 07:24</td>
+    <td>49</td><td></td><td>2026-12-20 09:23</td>
     <td>×1.5</td>
     <td><pre></pre></td>
   </tr>
@@ -164,15 +165,12 @@
 
 <h2>Warnings</h2><ul><li>static data: trait DA_Heartsteel19 (Heartsteel) has odd breakpoints [1, 3, 5, 7, 7]</li><li>static data: trait DA_OceanSong19 (Beach Pop) has odd breakpoints [0]</li><li>static data: trait DA_Pentakill19 (Pentakill) has odd breakpoints [3, 5, 7, 7]</li><li>static data: trait DA_TrueDamage19 (True Damage) has odd breakpoints [3, 5, 5, 3, 5, 5]</li><li>static data: trait DA_MysticInstrument19 (Mystical Instrument) has odd breakpoints [0]</li><li>tftcoaching: tier list still on patch 19.1 (newest 19.2): weight x0.5</li></ul>
 
-<h2>Matches to check <small>(6)</small></h2>
+<h2>Matches to check <small>(5)</small></h2>
 <p>A comp whose link to another canonical comp is about as strong as its link to its own (score = shared-unit
 Jaccard + 0.2 if the main carry is shared). A score of 0 on its own side means it was kept apart because the other
 group already holds a comp from the same site. Fix with <code>data/manual_matches.yaml</code>.</p>
 <table>
   <tr><th>Comp (key)</th><th>Placed in</th><th>Own</th><th>Also close to</th><th>Score</th></tr>
-  
-  <tr><td>KAI&#39;SA &gt; Lvl 7 reroll<br><code>metatft_pro:b9f12477-6ddf-4d8f-8bb1-f4909a1499cf</code></td><td>KAI&#39;SA &gt; Lvl 7 reroll</td><td>0.0</td>
-      <td>Draven Viego Reroll<br><code>tftcoaching:zskknpo</code></td><td>0.556</td></tr>
   
   <tr><td>Senna Reroll<br><code>tftcoaching:tlr3uqs</code></td><td>Senna Reroll</td><td>0.0</td>
       <td>EZ Lucian<br><code>lacasita:lucian</code></td><td>0.617</td></tr>
@@ -195,73 +193,85 @@ group already holds a comp from the same site. Fix with <code>data/manual_matche
 
 
 
-<h2>Measured strength: comps without a MetaTFT group <small>(24 of 82)</small></h2>
+<h2>Measured strength: comps without a MetaTFT group <small>(23 of 82)</small></h2>
 <p>No MetaTFT group (Diamond+, last 10 days) shares enough units with any site's board of the comp:
 Jaccard 0.60 when the comp's carry holds items in the group,
 0.75 otherwise. Their tier, board and
 items come from the sites alone.</p>
-<ul class="cols"><li>Dig On This Jazz <small>(B · 1 site)</small></li><li>Swiftstriker Graves <small>(B · 3 sites)</small></li><li>Bitch Please <small>(B · 1 site)</small></li><li>Classic Rock Jhin <small>(B · 1 site)</small></li><li>DO IT, MALZAHAR! <small>(B · 1 site)</small></li><li>Full Tanky Malzahar <small>(B · 1 site)</small></li><li>Heartsteel Malzahar <small>(B · 1 site)</small></li><li>Beach Pop Choreographers <small>(B · 1 site)</small></li><li>EDM Swiftstrikers <small>(B · 1 site)</small></li><li>Ionic Spark Renegades <small>(B · 1 site)</small></li><li>Jazz Swiftstrikers <small>(B · 1 site)</small></li><li>R&amp;B Arcanists <small>(B · 1 site)</small></li><li>DIEGO <small>(B · 6 sites)</small></li><li>Trickshot Draven <small>(B · 2 sites)</small></li><li>Senna Reroll <small>(C · 1 site)</small></li><li>Akali 350+ Cashout <small>(C · 1 site)</small></li><li>Candy-Sweet Lux <small>(C · 1 site)</small></li><li>GNAR &gt; Juggernaut &gt; Lvl 5 reroll <small>(C · 1 site)</small></li><li>Good Collab Camille <small>(C · 1 site)</small></li><li>I LOVE U-NARA <small>(C · 1 site)</small></li><li>Together on the beach <small>(C · 1 site)</small></li><li>Varmille Reroll <small>(C · 1 site)</small></li><li>True Damage Cashout <small>(C · 1 site)</small></li><li>Dig On This Jazz <small>(A, X · 1 site)</small></li></ul>
+<ul class="cols"><li>Goth Vladdies <small>(B · 4 sites)</small></li><li>Swiftstriker Graves <small>(B · 3 sites)</small></li><li>Bitch Please <small>(B · 1 site)</small></li><li>Classic Rock Jhin <small>(B · 1 site)</small></li><li>DO IT, MALZAHAR! <small>(B · 1 site)</small></li><li>Full Tanky Malzahar <small>(B · 1 site)</small></li><li>Heartsteel Malzahar <small>(B · 1 site)</small></li><li>Beach Pop Choreographers <small>(B · 1 site)</small></li><li>EDM Swiftstrikers <small>(B · 1 site)</small></li><li>Ionic Spark Renegades <small>(B · 1 site)</small></li><li>Jazz Swiftstrikers <small>(B · 1 site)</small></li><li>R&amp;B Arcanists <small>(B · 1 site)</small></li><li>DIEGO <small>(B · 6 sites)</small></li><li>Trickshot Draven <small>(B · 2 sites)</small></li><li>Senna Reroll <small>(C · 1 site)</small></li><li>Akali 350+ Cashout <small>(C · 1 site)</small></li><li>Candy-Sweet Lux <small>(C · 1 site)</small></li><li>GNAR &gt; Juggernaut &gt; Lvl 5 reroll <small>(C · 1 site)</small></li><li>True Damage Cashout <small>(C · 1 site)</small></li><li>Good Collab Camille <small>(C · 1 site)</small></li><li>I LOVE U-NARA <small>(C · 1 site)</small></li><li>Together on the beach <small>(C · 1 site)</small></li><li>Varmille Reroll <small>(C · 1 site)</small></li></ul>
 <h2>Measured strength: matches to check <small>(Jaccard under 0.8)</small></h2>
 <table>
   <tr><th>Comp</th><th>Tier</th><th>MetaTFT group</th><th>Jaccard</th><th>Boards</th><th>Expected place</th><th>Same group as</th></tr>
   
   <tr><td>Xayah Flex</td><td>B</td><td><code>431044</code></td><td>0.64</td>
-      <td>5,294</td><td>4.61 ±0.05</td>
+      <td>3,773</td><td>4.53 ±0.06</td>
       <td></td></tr>
   
   <tr><td>True Damage Cashout</td><td>C</td><td><code>431015</code></td><td>0.60</td>
-      <td>10,326</td><td>4.52 ±0.04</td>
+      <td>7,597</td><td>4.51 ±0.04</td>
       <td>Sad Senna</td></tr>
   
+  <tr><td>Dig On This Jazz</td><td>C</td><td><code>431067</code></td><td>0.78</td>
+      <td>1,612</td><td>5.55 ±0.09</td>
+      <td></td></tr>
+  
   <tr><td>100% Chance of Slay</td><td>C</td><td><code>431061</code></td><td>0.70</td>
-      <td>1,052</td><td>5.47 ±0.11</td>
+      <td>609</td><td>5.32 ±0.14</td>
       <td>FIRE/STARTER</td></tr>
   
-  <tr><td>Klap&#39;Sante</td><td>C</td><td><code>431040</code></td><td>0.60</td>
-      <td>1,234</td><td>5.04 ±0.10</td>
-      <td>6 Bodyguard Renata</td></tr>
-  
   <tr><td>Heartsteel Managers</td><td>C</td><td><code>431063</code></td><td>0.60</td>
-      <td>602</td><td>5.31 ±0.16</td>
+      <td>444</td><td>5.38 ±0.17</td>
       <td></td></tr>
   
   <tr><td>Lifeguard on Duty</td><td>C</td><td><code>431054</code></td><td>0.78</td>
-      <td>202</td><td>5.67 ±0.23</td>
+      <td>118</td><td>5.47 ±0.28</td>
       <td></td></tr>
   
+  <tr><td>Max Cap Slayers</td><td>C</td><td><code>431045</code></td><td>0.78</td>
+      <td>1,184</td><td>4.98 ±0.10</td>
+      <td></td></tr>
+  
+  <tr><td>Klap&#39;Sante</td><td>C</td><td><code>431040</code></td><td>0.60</td>
+      <td>493</td><td>5.14 ±0.16</td>
+      <td>6 Bodyguard Renata</td></tr>
+  
   <tr><td>Samira IQ</td><td>C</td><td><code>431051</code></td><td>0.60</td>
-      <td>577</td><td>5.66 ±0.15</td>
+      <td>291</td><td>5.63 ±0.20</td>
       <td></td></tr>
   
   <tr><td>Kaynarina</td><td>C</td><td><code>431057</code></td><td>0.62</td>
-      <td>330</td><td>5.90 ±0.17</td>
+      <td>197</td><td>5.69 ±0.21</td>
       <td></td></tr>
   
   <tr><td>He&#39;s Electric Kennen</td><td>B</td><td><code>431003</code></td><td>0.78</td>
-      <td>660</td><td>4.28 ±0.14</td>
+      <td>433</td><td>4.40 ±0.17</td>
+      <td></td></tr>
+  
+  <tr><td>Dig On This Jazz</td><td>B</td><td><code>431067</code></td><td>0.78</td>
+      <td>1,612</td><td>5.55 ±0.09</td>
       <td></td></tr>
   
   <tr><td>100% Chance of Slay</td><td>C</td><td><code>431061</code></td><td>0.70</td>
-      <td>1,052</td><td>5.47 ±0.11</td>
+      <td>609</td><td>5.32 ±0.14</td>
       <td>FIRE/STARTER</td></tr>
   
   <tr><td>Dancin N Prancin Lillia</td><td>C</td><td><code>431016</code></td><td>0.78</td>
-      <td>512</td><td>4.69 ±0.17</td>
+      <td>301</td><td>4.68 ±0.19</td>
       <td>K/DA RE/ROLL</td></tr>
   
   <tr><td>How to play Double Trouble V2</td><td>-</td><td><code>431008</code></td><td>0.71</td>
-      <td>7,008</td><td>4.53 ±0.04</td>
+      <td>4,369</td><td>4.44 ±0.06</td>
       <td>Slayer Viego</td></tr>
   
 </table>
 
 
 <h2>Comps listed by one site <small>(31)</small></h2>
-<ul class="cols"><li>Dig On This Jazz <small>(TFT Academy X (A))</small></li><li>Dig On This Jazz <small>(La Casita del TFT A)</small></li><li>Bitch Please <small>(La Casita del TFT B)</small></li><li>Classic Rock Jhin <small>(La Casita del TFT B)</small></li><li>DO IT, MALZAHAR! <small>(La Casita del TFT B)</small></li><li>Full Tanky Malzahar <small>(La Casita del TFT B)</small></li><li>Heartsteel Malzahar <small>(La Casita del TFT B)</small></li><li>Beach Pop Choreographers <small>(tftactics.gg A)</small></li><li>EDM Swiftstrikers <small>(tftactics.gg A)</small></li><li>Ionic Spark Renegades <small>(tftactics.gg A)</small></li><li>Jazz Swiftstrikers <small>(tftactics.gg A)</small></li><li>R&amp;B Arcanists <small>(tftactics.gg A)</small></li><li>KAI&#39;SA &gt; Lvl 7 reroll <small>(MetaTFT Pro Comps B)</small></li><li>Senna Reroll <small>(TFT Coaching C)</small></li><li>Akali 350+ Cashout <small>(La Casita del TFT C)</small></li><li>Candy-Sweet Lux <small>(La Casita del TFT C)</small></li><li>GNAR &gt; Juggernaut &gt; Lvl 5 reroll <small>(MetaTFT Pro Comps C)</small></li><li>Ashe Strikers <small>(TFT Academy C)</small></li><li>Good Collab Camille <small>(La Casita del TFT D)</small></li><li>I LOVE U-NARA <small>(La Casita del TFT D)</small></li><li>Together on the beach <small>(La Casita del TFT D)</small></li><li>Varmille Reroll <small>(La Casita del TFT D)</small></li><li>True Damage Cashout <small>(TFT Academy C)</small></li><li>Juggernaut Yummi <small>(La Casita del TFT C)</small></li><li>100% Chance of Slay <small>(La Casita del TFT B)</small></li><li>Klap&#39;Sante <small>(La Casita del TFT C)</small></li><li>Heartsteel Managers <small>(tftactics.gg A)</small></li><li>Lifeguard on Duty <small>(tftactics.gg A)</small></li><li>Samira IQ <small>(La Casita del TFT C)</small></li><li>How to play Double Trouble V1 <small>(La Casita del TFT X)</small></li><li>How to play Double Trouble V2 <small>(La Casita del TFT X)</small></li></ul>
+<ul class="cols"><li>Bitch Please <small>(La Casita del TFT B)</small></li><li>Classic Rock Jhin <small>(La Casita del TFT B)</small></li><li>DO IT, MALZAHAR! <small>(La Casita del TFT B)</small></li><li>Full Tanky Malzahar <small>(La Casita del TFT B)</small></li><li>Heartsteel Malzahar <small>(La Casita del TFT B)</small></li><li>Beach Pop Choreographers <small>(tftactics.gg A)</small></li><li>EDM Swiftstrikers <small>(tftactics.gg A)</small></li><li>Ionic Spark Renegades <small>(tftactics.gg A)</small></li><li>Jazz Swiftstrikers <small>(tftactics.gg A)</small></li><li>R&amp;B Arcanists <small>(tftactics.gg A)</small></li><li>Dig On This Jazz <small>(TFT Academy X (A))</small></li><li>Senna Reroll <small>(TFT Coaching C)</small></li><li>Akali 350+ Cashout <small>(La Casita del TFT C)</small></li><li>Candy-Sweet Lux <small>(La Casita del TFT C)</small></li><li>GNAR &gt; Juggernaut &gt; Lvl 5 reroll <small>(MetaTFT Pro Comps C)</small></li><li>Dig On This Jazz <small>(La Casita del TFT A)</small></li><li>Max Cap Aphelios <small>(TFT Academy X (B))</small></li><li>True Damage Cashout <small>(TFT Academy C)</small></li><li>Good Collab Camille <small>(La Casita del TFT D)</small></li><li>I LOVE U-NARA <small>(La Casita del TFT D)</small></li><li>Together on the beach <small>(La Casita del TFT D)</small></li><li>Varmille Reroll <small>(La Casita del TFT D)</small></li><li>Juggernaut Yummi <small>(La Casita del TFT C)</small></li><li>Ashe Strikers <small>(TFT Academy C)</small></li><li>100% Chance of Slay <small>(La Casita del TFT B)</small></li><li>Heartsteel Managers <small>(tftactics.gg A)</small></li><li>Lifeguard on Duty <small>(tftactics.gg A)</small></li><li>Klap&#39;Sante <small>(La Casita del TFT C)</small></li><li>Samira IQ <small>(La Casita del TFT C)</small></li><li>How to play Double Trouble V1 <small>(La Casita del TFT X)</small></li><li>How to play Double Trouble V2 <small>(La Casita del TFT X)</small></li></ul>
 
 
 <h2>Items with no Riot id <small>(shown by name; they do not affect matching)</small></h2>
-<ul class="cols"><li><code>TFT_Item_PowerGauntlet</code> × 25</li></ul>
+<ul class="cols"><li><code>TFT_Item_PowerGauntlet</code> × 24</li></ul>
 
 <h2>All matches</h2>
 <table class="small">
@@ -369,9 +379,9 @@ items come from the sites alone.</p>
   
   <tr><td>Candy-Sweet Lux</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/kda-genius-lux-reroll" target="_blank" rel="noopener">Candy-Sweet Lux</a></td><td>C</td><td><code>lacasita:kda-genius-lux-reroll</code></td></tr>
   
-  <tr><td>Chordekaiser</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/legendary-nidalee-flex" target="_blank" rel="noopener">Nidakaiser</a></td><td>A</td><td><code>lacasita:legendary-nidalee-flex</code></td></tr>
+  <tr><td>Chordekaiser</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/legendary-nidalee-flex" target="_blank" rel="noopener">Nidakaiser</a></td><td>B</td><td><code>lacasita:legendary-nidalee-flex</code></td></tr>
   
-  <tr><td>Chordekaiser</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-chordekaiser" target="_blank" rel="noopener">Chordekaiser</a></td><td>B</td><td><code>tftacademy:set-19-chordekaiser</code></td></tr>
+  <tr><td>Chordekaiser</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-chordekaiser" target="_blank" rel="noopener">Chordekaiser</a></td><td>C</td><td><code>tftacademy:set-19-chordekaiser</code></td></tr>
   
   <tr><td>Chordekaiser</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/rb-pentakill" target="_blank" rel="noopener">R&amp;B Pentakill</a></td><td>Meta</td><td><code>tftflow:rb-pentakill</code></td></tr>
   
@@ -408,6 +418,8 @@ items come from the sites alone.</p>
   <tr><td>Dig On This Jazz</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-dig-on-this-jazz" target="_blank" rel="noopener">Dig On This Jazz</a></td><td>X (A)</td><td><code>tftacademy:set-19-dig-on-this-jazz</code></td></tr>
   
   <tr><td>Draven Kai&#39;Sa</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/max-cap-draaaaven" target="_blank" rel="noopener">Trick Shot Draven</a></td><td>A</td><td><code>lacasita:max-cap-draaaaven</code></td></tr>
+  
+  <tr><td>Draven Kai&#39;Sa</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">DRAVEN &amp; KAI&#39;SA &gt; Lvl 7 reroll</a></td><td>S</td><td><code>metatft_pro:b9f12477-6ddf-4d8f-8bb1-f4909a1499cf</code></td></tr>
   
   <tr><td>Draven Kai&#39;Sa</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-draven-kaisa" target="_blank" rel="noopener">Draven Kai&#39;Sa</a></td><td>A</td><td><code>tftacademy:set-19-draven-kaisa</code></td></tr>
   
@@ -465,7 +477,7 @@ items come from the sites alone.</p>
   
   <tr><td>He&#39;s Electric Kennen</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/hes-electric-kennen" target="_blank" rel="noopener">He&#39;s Electric Kennen</a></td><td>Other</td><td><code>tftflow:hes-electric-kennen</code></td></tr>
   
-  <tr><td>Heartsteel Aphelios</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/max-heartsteel" target="_blank" rel="noopener">Max Heartsteel</a></td><td>B</td><td><code>lacasita:max-heartsteel</code></td></tr>
+  <tr><td>Heartsteel Aphelios</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/max-heartsteel" target="_blank" rel="noopener">Max Heartsteel</a></td><td>A</td><td><code>lacasita:max-heartsteel</code></td></tr>
   
   <tr><td>Heartsteel Aphelios</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">APHELIOS &gt; Heartsteel &gt; Lvl 9</a></td><td>D</td><td><code>metatft_pro:eabd427b-87d2-4cf2-8d41-f536fe1858ed</code></td></tr>
   
@@ -483,11 +495,11 @@ items come from the sites alone.</p>
   
   <tr><td>How to play Double Trouble V2</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/how-to-play-double-trouble-v1" target="_blank" rel="noopener">How to play Double Trouble V2</a></td><td>X</td><td><code>lacasita:how-to-play-double-trouble-v1</code></td></tr>
   
-  <tr><td>Hyperpop Reroll</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/ziggy-ziggs-seraphine" target="_blank" rel="noopener">Ziggy-Ziggs Seraphine</a></td><td>A</td><td><code>lacasita:ziggy-ziggs-seraphine</code></td></tr>
+  <tr><td>Hyperpop Reroll</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/ziggy-ziggs-seraphine" target="_blank" rel="noopener">Ziggy-Ziggs Seraphine</a></td><td>C</td><td><code>lacasita:ziggy-ziggs-seraphine</code></td></tr>
   
   <tr><td>Hyperpop Reroll</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">ZIGGS &gt; Hyperpop &gt; Lvl 5 &amp; 6 reroll</a></td><td>B</td><td><code>metatft_pro:c69f59bc-9e77-407f-8414-2f855d336d90</code></td></tr>
   
-  <tr><td>Hyperpop Reroll</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll" target="_blank" rel="noopener">Hyperpop Reroll</a></td><td>B</td><td><code>tftacademy:set-19-hyperpop-reroll</code></td></tr>
+  <tr><td>Hyperpop Reroll</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll" target="_blank" rel="noopener">Hyperpop Reroll</a></td><td>C</td><td><code>tftacademy:set-19-hyperpop-reroll</code></td></tr>
   
   <tr><td>Hyperpop Reroll</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Hyperpop Arcanists</a></td><td>A</td><td><code>tftactics:hyperpop-arcanists</code></td></tr>
   
@@ -511,9 +523,9 @@ items come from the sites alone.</p>
   
   <tr><td>JAXDD</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/edm-jax" target="_blank" rel="noopener">JAXD</a></td><td>A</td><td><code>lacasita:edm-jax</code></td></tr>
   
-  <tr><td>JAXDD</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">JAX &gt; Bodyguards &gt; Lvl 6 reroll</a></td><td>A</td><td><code>metatft_pro:061fad04-5f48-4b41-ba38-02bcd2606185</code></td></tr>
+  <tr><td>JAXDD</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">JAX &gt; Bodyguards &gt; Lvl 6 reroll</a></td><td>S</td><td><code>metatft_pro:061fad04-5f48-4b41-ba38-02bcd2606185</code></td></tr>
   
-  <tr><td>JAXDD</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-jaxdd" target="_blank" rel="noopener">JAXDD</a></td><td>S</td><td><code>tftacademy:set-19-jaxdd</code></td></tr>
+  <tr><td>JAXDD</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-jaxdd" target="_blank" rel="noopener">JAXDD</a></td><td>A</td><td><code>tftacademy:set-19-jaxdd</code></td></tr>
   
   <tr><td>JAXDD</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">EDM Bodyguards</a></td><td>A</td><td><code>tftactics:edm-bodyguards</code></td></tr>
   
@@ -563,8 +575,6 @@ items come from the sites alone.</p>
   
   <tr><td>K/DA RE/ROLL</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/k-da-reroll" target="_blank" rel="noopener">K/DA Reroll</a></td><td>Meta</td><td><code>tftflow:k-da-reroll</code></td></tr>
   
-  <tr><td>KAI&#39;SA &gt; Lvl 7 reroll</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">KAI&#39;SA &gt; Lvl 7 reroll</a></td><td>B</td><td><code>metatft_pro:b9f12477-6ddf-4d8f-8bb1-f4909a1499cf</code></td></tr>
-  
   <tr><td>Karthus Juggs</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/karthus-juggernaut" target="_blank" rel="noopener">Karthus Juggernaut</a></td><td>C</td><td><code>lacasita:karthus-juggernaut</code></td></tr>
   
   <tr><td>Karthus Juggs</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-jugg-karthus" target="_blank" rel="noopener">Karthus Juggs</a></td><td>C</td><td><code>tftacademy:set-19-jugg-karthus</code></td></tr>
@@ -603,6 +613,8 @@ items come from the sites alone.</p>
   
   <tr><td>Malzahar Prodigy</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/malzahar-reroll-3" target="_blank" rel="noopener">Malzahar Reroll</a></td><td>Meta</td><td><code>tftflow:malzahar-reroll-3</code></td></tr>
   
+  <tr><td>Max Cap Aphelios</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-max-cap-aphelios" target="_blank" rel="noopener">Max Cap Aphelios</a></td><td>X (B)</td><td><code>tftacademy:set-19-max-cap-aphelios</code></td></tr>
+  
   <tr><td>Max Cap Slayers</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/heartsteel-yone" target="_blank" rel="noopener">Max Cap Slayers</a></td><td>D</td><td><code>lacasita:heartsteel-yone</code></td></tr>
   
   <tr><td>Max Cap Slayers</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">Heartsteel Slayers</a></td><td>A</td><td><code>tftactics:heartsteel-slayers</code></td></tr>
@@ -633,11 +645,11 @@ items come from the sites alone.</p>
   
   <tr><td>ReneGraves</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-graves-juggs" target="_blank" rel="noopener">ReneGraves</a></td><td>C</td><td><code>tftacademy:set-19-graves-juggs</code></td></tr>
   
-  <tr><td>Renegade Reroll</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/qiyana-special-rng-v1" target="_blank" rel="noopener">RNG Qiyana Reroll</a></td><td>A</td><td><code>lacasita:qiyana-special-rng-v1</code></td></tr>
+  <tr><td>Renegade Reroll</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/qiyana-special-rng-v1" target="_blank" rel="noopener">RNG Qiyana Reroll</a></td><td>S</td><td><code>lacasita:qiyana-special-rng-v1</code></td></tr>
   
-  <tr><td>Renegade Reroll</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">QIYANA &gt; Lvl 6 reroll</a></td><td>A</td><td><code>metatft_pro:b0eacfb6-816e-40c5-bccd-d485bee56797</code></td></tr>
+  <tr><td>Renegade Reroll</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">QIYANA &gt; Lvl 6 reroll</a></td><td>S</td><td><code>metatft_pro:b0eacfb6-816e-40c5-bccd-d485bee56797</code></td></tr>
   
-  <tr><td>Renegade Reroll</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-samira-qiyana" target="_blank" rel="noopener">Renegade Reroll</a></td><td>A</td><td><code>tftacademy:set-19-samira-qiyana</code></td></tr>
+  <tr><td>Renegade Reroll</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-samira-qiyana" target="_blank" rel="noopener">Renegade Reroll</a></td><td>S</td><td><code>tftacademy:set-19-samira-qiyana</code></td></tr>
   
   <tr><td>Renegade Reroll</td><td>tftactics</td><td><a href="https://tftactics.gg/tierlist/team-comps" target="_blank" rel="noopener">True Damage Renegades</a></td><td>S</td><td><code>tftactics:true-damage-renegades</code></td></tr>
   
@@ -655,11 +667,11 @@ items come from the sites alone.</p>
   
   <tr><td>Rock Idol</td><td>tftflow</td><td><a href="https://tftflow.com/composition/set19/rock" target="_blank" rel="noopener">Rock</a></td><td>Other</td><td><code>tftflow:rock</code></td></tr>
   
-  <tr><td>Sad Sax</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/bardxophone" target="_blank" rel="noopener">Bardxophone</a></td><td>C</td><td><code>lacasita:bardxophone</code></td></tr>
+  <tr><td>Sad Sax</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/bardxophone" target="_blank" rel="noopener">Bardxophone</a></td><td>B</td><td><code>lacasita:bardxophone</code></td></tr>
   
   <tr><td>Sad Sax</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">BARD &gt; Lvl 7 reroll</a></td><td>C</td><td><code>metatft_pro:6c6d4527-5dc4-4961-be0c-3283022ffb95</code></td></tr>
   
-  <tr><td>Sad Sax</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-sad-sax" target="_blank" rel="noopener">Sad Sax</a></td><td>C</td><td><code>tftacademy:set-19-sad-sax</code></td></tr>
+  <tr><td>Sad Sax</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-sad-sax" target="_blank" rel="noopener">Sad Sax</a></td><td>B</td><td><code>tftacademy:set-19-sad-sax</code></td></tr>
   
   <tr><td>Sad Senna</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/heartsteel-senna" target="_blank" rel="noopener">Sad Senna</a></td><td>B</td><td><code>lacasita:heartsteel-senna</code></td></tr>
   
@@ -741,7 +753,7 @@ items come from the sites alone.</p>
   
   <tr><td>Vayne Graves</td><td>lacasita</td><td><a href="https://lacasitadeltft.com/tierlist/comps/19/graves-vayne" target="_blank" rel="noopener">An expensive composition</a></td><td>A</td><td><code>lacasita:graves-vayne</code></td></tr>
   
-  <tr><td>Vayne Graves</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">VAYNE &gt; Lvl 8 push</a></td><td>S</td><td><code>metatft_pro:ff95c292-461b-4567-9382-721f8eff74fc</code></td></tr>
+  <tr><td>Vayne Graves</td><td>metatft_pro</td><td><a href="https://www.metatft.com/pro-comps" target="_blank" rel="noopener">VAYNE &gt; Lvl 8 push</a></td><td>A</td><td><code>metatft_pro:ff95c292-461b-4567-9382-721f8eff74fc</code></td></tr>
   
   <tr><td>Vayne Graves</td><td>tftacademy</td><td><a href="https://tftacademy.com/tierlist/comps/set-19-vayne-graves" target="_blank" rel="noopener">Vayne Graves</a></td><td>A</td><td><code>tftacademy:set-19-vayne-graves</code></td></tr>
   
