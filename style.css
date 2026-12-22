@@ -22,7 +22,10 @@ a { color: inherit; } img { font-size: 8px; overflow: hidden; } [hidden] { displ
 
 /* ---------------------------------------------------------------- header */
 .wrap { max-width: 1680px; margin: 0 auto; padding: 22px 32px 24px; }
-.infobox { display: flex; flex-wrap: wrap; gap: 8px; }
+.infobox { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ver { display: inline-flex; margin-left: auto; padding: 3px; border-radius: 10px; background: var(--clickable); }
+.ver a { padding: 5px 15px; border-radius: 8px; font-size: 13px; line-height: 18px; font-weight: 700; color: var(--text2); text-decoration: none; } .ver a:hover { color: #fff; } .ver a.on { background: var(--primary); color: #1a1400; }
+.ver a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .pill { display: inline-flex; align-items: center; gap: 7px; height: 26px; padding: 2px 11px; border-radius: 999px; font-size: 12px;
   background: var(--clickable); color: var(--text2); font-weight: 600; text-decoration: none; white-space: nowrap; } .pill.warn { color: var(--primary); }
 .ptitle { display: flex; align-items: center; gap: 12px; margin: 12px 0 10px; font-family: var(--title); font-stretch: 62%; font-weight: 700; font-size: 40px; line-height: 1;
