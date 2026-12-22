@@ -313,4 +313,4 @@ footer a { color: inherit; } footer { color: #7b84a3; font-size: 12px; max-width
 .about2 { margin: 26px 4px 0; padding: 16px 20px; border-radius: 14px; background: var(--card); color: var(--text2); font-size: 13.5px; line-height: 1.55; } .about2 summary { cursor: pointer; font-weight: 700; color: var(--text); } .about2 li { margin: 5px 0; }
 .bt tr.few { opacity: .5; }
 .row.tL { --tc: #8d9ac4; } .row.tL .badge { background: linear-gradient(135deg, #7f8cb8, #56628c); } .row.tL .badge b { font-size: 26px; }
-.cell .un { white-space: nowrap; overflow-wrap: normal; font-size: 12px; }
+.cell .un { overflow-wrap: normal; word-break: keep-all; font-size: 12px; }
