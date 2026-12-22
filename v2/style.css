@@ -314,3 +314,6 @@ footer a { color: inherit; } footer { color: #7b84a3; font-size: 12px; max-width
 .bt tr.few { opacity: .5; }
 .row.tL { --tc: #8d9ac4; } .row.tL .badge { background: linear-gradient(135deg, #7f8cb8, #56628c); } .row.tL .badge b { font-size: 26px; }
 .cell .un { overflow-wrap: normal; word-break: keep-all; font-size: 12px; }
+.rng s { position: absolute; top: 0; width: 7px; height: 7px; margin-left: -3px; background: #fff; transform: rotate(45deg); border-radius: 1px; box-shadow: 0 0 0 1.5px var(--bg); }
+.spl { font: 700 10.5px/1 Overpass, "Segoe UI", system-ui, sans-serif; font-style: normal; padding: 2px 5px; border-radius: 5px; background: rgba(150, 170, 255, .16); white-space: nowrap; } .spl.up { color: var(--ok); } .spl.down { color: var(--ko); }
+.plc b { white-space: nowrap; } .plc b .spl { margin-right: 6px; vertical-align: 3px; }
