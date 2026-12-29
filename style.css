@@ -289,3 +289,4 @@ footer a { color: inherit; } footer { color: #7b84a3; font-size: 12px; max-width
   .stg .num { justify-content: center; align-self: start; width: 28px; height: 28px; margin: 0; border-radius: 9px; background: var(--gc); color: #12131c; font-size: 13px; } .stg .num::before { display: none; } .stg:not(:last-child) .num::after { position: absolute; left: 13px; top: 32px; bottom: 4px; width: 3px; height: auto; } .stg:last-child .num::after { display: none; }
   .do { min-height: 28px; } .vh { flex-wrap: wrap; } .vh .tag ~ span { order: 3; flex-basis: 100%; } .vh small { margin-left: auto; } .vu { gap: 3px; } .vu .hx { width: 31px; } .vu .gone .hx { width: 26px; } .bt .ci { display: none; }
 }
+.lnk { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 13px; border-radius: 10px; background: var(--clickable); color: var(--text); font-weight: 700; font-size: 13px; text-decoration: none; } .lnk:hover { color: #fff; background: var(--card2); }

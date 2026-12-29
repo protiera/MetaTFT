@@ -289,6 +289,7 @@ footer a { color: inherit; } footer { color: #7b84a3; font-size: 12px; max-width
   .stg .num { justify-content: center; align-self: start; width: 28px; height: 28px; margin: 0; border-radius: 9px; background: var(--gc); color: #12131c; font-size: 13px; } .stg .num::before { display: none; } .stg:not(:last-child) .num::after { position: absolute; left: 13px; top: 32px; bottom: 4px; width: 3px; height: auto; } .stg:last-child .num::after { display: none; }
   .do { min-height: 28px; } .vh { flex-wrap: wrap; } .vh .tag ~ span { order: 3; flex-basis: 100%; } .vh small { margin-left: auto; } .vu { gap: 3px; } .vu .hx { width: 31px; } .vu .gone .hx { width: 26px; } .bt .ci { display: none; }
 }
+.lnk { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 13px; border-radius: 10px; background: var(--clickable); color: var(--text); font-weight: 700; font-size: 13px; text-decoration: none; } .lnk:hover { color: #fff; background: var(--card2); }
 
 /* version 2: the place and its margin on the row, the ladder of ranks in the sheet */
 .crow { grid-template-columns: 48px minmax(0, 1fr) auto auto; }
@@ -317,3 +318,19 @@ footer a { color: inherit; } footer { color: #7b84a3; font-size: 12px; max-width
 .rng s { position: absolute; top: 0; width: 7px; height: 7px; margin-left: -3px; background: #fff; transform: rotate(45deg); border-radius: 1px; box-shadow: 0 0 0 1.5px var(--bg); }
 .spl { font: 700 10.5px/1 Overpass, "Segoe UI", system-ui, sans-serif; font-style: normal; padding: 2px 5px; border-radius: 5px; background: rgba(150, 170, 255, .16); white-space: nowrap; } .spl.up { color: var(--ok); } .spl.down { color: var(--ko); }
 .plc b { white-space: nowrap; } .plc b .spl { margin-right: 6px; vertical-align: 3px; }
+/* emblems.html: pick up to three emblems, comps in order */
+.embar { display: flex; align-items: center; gap: 12px 18px; flex-wrap: wrap; } .held { display: flex; align-items: center; gap: 6px; }
+.slot { width: 50px; height: 50px; padding: 3px; border: 2px dashed rgba(150, 170, 255, .35); border-radius: 12px; background: none; } .slot.on { border: 2px solid var(--primary); background: var(--clickable); cursor: pointer; } .slot img { width: 100%; height: 100%; border-radius: 8px; display: block; }
+.ems { display: flex; flex-wrap: wrap; gap: 4px; flex: 1 1 600px; } .ems button { width: 66px; padding: 4px 2px 3px; border: 2px solid transparent; border-radius: 10px; background: var(--clickable); color: var(--text2); cursor: pointer; } .ems button:hover:enabled { border-color: rgba(255, 255, 255, .3); } .ems button.on { border-color: var(--primary); } .ems button:disabled:not(.on) { opacity: .45; cursor: default; }
+.ems img { width: 30px; height: 30px; display: block; margin: 0 auto 2px; border-radius: 6px; } .ems small { display: block; font: 600 10.5px/1.1 Overpass, "Segoe UI", system-ui, sans-serif; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ehint { margin: 40px 0; text-align: center; color: var(--muted); font-size: 15px; } .emore { text-align: center; margin: 12px 0; }
+.eres { display: grid; gap: 7px; } .erow { display: grid; grid-template-columns: 26px 50px 200px 84px minmax(230px, 1fr) auto; align-items: center; gap: 12px; padding: 9px 14px 9px 10px; border-radius: 12px; background: var(--card); color: var(--text); text-decoration: none; } a.erow:hover { background: var(--card2); } a.erow:focus-visible { outline: 2px solid var(--primary); }
+.erow.top { box-shadow: inset 3px 0 0 var(--primary); } .en { font: 900 17px/1 var(--wide); color: var(--muted); text-align: center; } .top .en { color: var(--primary); }
+.enm { display: grid; gap: 5px; } .enm b { font-size: 15px; line-height: 1.2; } .enm small { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 7px; font-size: 12px; color: var(--muted); }
+.tl { font: 900 11px/1 var(--wide); font-style: normal; padding: 3px 5px; border-radius: 5px; color: #1a1400; } .tS { background: var(--tier-S); } .tA { background: var(--tier-A); } .tB { background: var(--tier-B); } .tC { background: var(--tier-C); }
+.est, .tie { font: 600 11px/1.2 Overpass, "Segoe UI", system-ui, sans-serif; font-style: normal; padding: 1px 6px; border-radius: 5px; background: rgba(150, 170, 255, .16); color: var(--text2); white-space: nowrap; }
+.epl { display: grid; gap: 3px; justify-items: center; } .epl b { font: 900 19px/1 var(--wide); } .epl small { font-size: 10.5px; color: var(--muted); white-space: nowrap; }
+.epa { display: grid; gap: 4px; } .epa > span { display: flex; align-items: center; gap: 7px; } .epa img { width: 24px; height: 24px; border-radius: 5px; } .epa b { font-size: 14px; min-width: 40px; color: var(--text2); } .epa b.good, .yes { color: var(--ok); } .epa b.bad { color: var(--ko); } .epa small { font-size: 12.5px; color: var(--text2); } .yes { font-weight: 700; }
+.ebd { display: flex; gap: 2px; } .eun { position: relative; width: 44px; padding-bottom: 8px; } .eit { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: center; gap: 1px; } .eit img { width: 21px; height: 21px; border-radius: 5px; box-shadow: 0 0 0 1.5px var(--primary); }
+@media (max-width: 1180px) { .erow { grid-template-columns: 26px 50px minmax(150px, 1fr) 84px minmax(230px, 1.4fr); } .ebd { grid-column: 3 / -1; } }
+.idle { opacity: .55; } .use { font-style: normal; font-weight: 700; color: var(--primary); } .eh { margin: 14px 4px 2px; font-size: 15px; color: var(--text2); } .ehint.low { margin: 8px 0; font-size: 13.5px; }
